@@ -2,6 +2,10 @@
 
 A pipeline for researching and producing fact-based animated explainer videos for YouTube, driven from Claude Code. Videos are drawn in HTML, CSS and JavaScript and rendered to MP4 with [HyperFrames](https://hyperframes.heygen.com); nothing is generated as an image.
 
+## Start here
+
+Open this folder in Claude Code and type anything, for example "hello" or "what do I do?". Claude looks at where the project is, tells you in plain words, and asks what you want to do next. You never need to type a command; the skills below are what it runs for you.
+
 ## The three phases
 
 | Phase | Skill | What it does | Writes |
@@ -18,6 +22,7 @@ Each phase reads the previous phase's file, so they can be run and redone indepe
 .claude/skills/     the three skills above
 pipeline/
   research/yt_research.py   YouTube search stats (yt-dlp, no API key)
+  research/yt_channel.py    profile of one channel taken as inspiration
   voice.mjs                 narration step; providers in pipeline/voices/
   build.mjs                 builds a video's HyperFrames files
   lib/                      timing (word-level cues) and the shared look
