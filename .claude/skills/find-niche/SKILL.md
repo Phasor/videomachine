@@ -7,9 +7,20 @@ description: Phase 1 of the video pipeline. Compare candidate YouTube niches on 
 
 Output: `channel/niche.md`, the one niche the channel commits to, with the evidence. Phase 2 (`/video-ideas`) reads it.
 
+## 0. Interview first
+
+Before any research, ask the person with the question dialog (AskUserQuestion; in a client without it, ask in plain text and wait). Ask everything in one go, and skip any question the conversation or `channel/niche.md` already answers:
+
+1. **Do you have a niche in mind, or do you want suggestions?** If they have one, treat it as the first candidate and still compare it against two or three alternatives.
+2. **Which subjects do you know well enough to tell when a script is wrong?** Offer broad areas as options (money and property, business and careers, technology, science and history, health); they can type their own.
+3. **Is anything off limits?** For example topics that read as financial, health or legal advice, politics, or news that needs daily turnaround.
+4. **How often do you want to publish, and how much time can you give to reviewing each video?** This rules out fast news niches for someone publishing weekly.
+
+Ask again once there is data, when the answer would change the recommendation: for example "these two niches both look open to small channels; which would you rather make thirty videos about?" Do not ask what the data can answer.
+
 ## 1. Candidates
 
-Start from what the person says they know or care about; add candidates until there are 4 to 6. A good candidate for this pipeline is:
+Start from what the person said in the interview; add candidates until there are 4 to 6. A good candidate for this pipeline is:
 
 - **explainable with numbers or steps**: the scenes are drawn in code (charts, counters, maps, simple cartoon objects), so topics that need real footage or faces are a poor fit;
 - **backed by public data**: official statistics, filings, published research;

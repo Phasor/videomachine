@@ -8,6 +8,17 @@ description: Phase 2 of the video pipeline. Within the channel's chosen niche, r
 Input: `channel/niche.md` (from `/find-niche`; if it is missing, ask for the niche or run that skill first).
 Output: `channel/ideas/<date>.md`, five ideas, best first. Phase 3 (`/make-video`) builds one.
 
+## 0. Interview first
+
+Before pulling data, ask the person with the question dialog (AskUserQuestion; in a client without it, ask in plain text and wait). One round, skipping anything already answered in the conversation:
+
+1. **Do you already have a topic or angle you want checked, or should the research lead?** A topic they bring becomes one of the five and is judged on the same evidence.
+2. **Timely or evergreen?** A video tied to this week's news, one that stays relevant for a year, or a mix.
+3. **How long should the video be?** Around 1 to 2 minutes (a test), 8 to 12 minutes (standard), or longer.
+4. **Anything to avoid this time?** A subject just covered, a sensitive angle, a competitor they do not want to echo.
+
+After the ideas are written, ask one more question: which of the five to make, with your recommendation as the first option.
+
 ## 1. Pull the data
 
 Needs `yt-dlp` (`python -m pip install -U yt-dlp`). No API key.

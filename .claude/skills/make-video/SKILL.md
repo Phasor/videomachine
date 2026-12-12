@@ -18,6 +18,17 @@ The steps are loosely coupled: each reads and writes plain files, so any one can
 | 5. Build | all of the above | `index.html`, `compositions/*.html` |
 | 6. Review and render | the built files | `renders/*.mp4` |
 
+## Interview first
+
+Before starting a new video, ask the person with the question dialog (AskUserQuestion; in a client without it, ask in plain text and wait). One round, skipping anything the conversation, the idea file or `channel/niche.md` already answers. Skip the interview entirely for a revision of an existing video.
+
+1. **Which idea?** Offer the ideas from the latest `channel/ideas/` file, the recommended one first, unless one was already named.
+2. **How long?** A short test of 1 to 2 minutes, or the full 8 to 12 minutes.
+3. **Which voice?** The free local voice, or a paid provider they have a key or plan for (see step 3). Say which ones are known to work in this repo.
+4. **Stop for approval, or run through?** Either stop at the storyline, the script and the first frames, or build to a rendered draft and review that.
+
+Later stops, when the person chose to be asked: the three storylines (step 2), the script before it is voiced, and frames from each scene before the render. At each, put the recommendation first.
+
 ## 0. Start the folder
 
 ```bash
