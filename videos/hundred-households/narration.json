@@ -1,0 +1,734 @@
+{
+  "provider": "kokoro",
+  "voice": "bm_george",
+  "lines": [
+    {
+      "id": "l1",
+      "path": "assets/voice/l1.wav",
+      "duration_s": 6.123,
+      "words": [
+        {
+          "text": "Picture",
+          "start": 0,
+          "end": 0.48
+        },
+        {
+          "text": "100",
+          "start": 0.48,
+          "end": 1.12
+        },
+        {
+          "text": "households",
+          "start": 1.12,
+          "end": 1.84
+        },
+        {
+          "text": "in",
+          "start": 1.84,
+          "end": 2.08
+        },
+        {
+          "text": "Britain.",
+          "start": 2.08,
+          "end": 2.88
+        },
+        {
+          "text": "How",
+          "start": 2.88,
+          "end": 3.2
+        },
+        {
+          "text": "many",
+          "start": 3.2,
+          "end": 3.52
+        },
+        {
+          "text": "of",
+          "start": 3.52,
+          "end": 3.76
+        },
+        {
+          "text": "them",
+          "start": 3.76,
+          "end": 4
+        },
+        {
+          "text": "could",
+          "start": 4,
+          "end": 4.32
+        },
+        {
+          "text": "buy",
+          "start": 4.32,
+          "end": 4.56
+        },
+        {
+          "text": "the",
+          "start": 4.56,
+          "end": 4.72
+        },
+        {
+          "text": "average",
+          "start": 4.72,
+          "end": 5.2
+        },
+        {
+          "text": "home",
+          "start": 5.2,
+          "end": 5.52
+        },
+        {
+          "text": "today.",
+          "start": 5.52,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "path": "assets/voice/l2.wav",
+      "duration_s": 5.355,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "text": "average",
+          "start": 0.16,
+          "end": 0.56
+        },
+        {
+          "text": "UK",
+          "start": 0.56,
+          "end": 1.04
+        },
+        {
+          "text": "home",
+          "start": 1.04,
+          "end": 1.36
+        },
+        {
+          "text": "now",
+          "start": 1.36,
+          "end": 1.68
+        },
+        {
+          "text": "costs",
+          "start": 1.76,
+          "end": 2.4
+        },
+        {
+          "text": "two",
+          "start": 2.4,
+          "end": 2.64
+        },
+        {
+          "text": "hundred",
+          "start": 2.8,
+          "end": 3.04
+        },
+        {
+          "text": "and",
+          "start": 3.12,
+          "end": 3.2
+        },
+        {
+          "text": "seventy",
+          "start": 3.44,
+          "end": 3.84
+        },
+        {
+          "text": "three",
+          "start": 3.92,
+          "end": 4.16
+        },
+        {
+          "text": "thousand",
+          "start": 4.16,
+          "end": 4.64
+        },
+        {
+          "text": "pounds.",
+          "start": 4.64,
+          "end": 5.2
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "path": "assets/voice/l3.wav",
+      "duration_s": 5.739,
+      "words": [
+        {
+          "text": "A",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "text": "10%",
+          "start": 0.16,
+          "end": 0.8
+        },
+        {
+          "text": "deposit",
+          "start": 0.96,
+          "end": 1.68
+        },
+        {
+          "text": "means",
+          "start": 1.68,
+          "end": 2.16
+        },
+        {
+          "text": "27,300",
+          "start": 2.16,
+          "end": 4.24
+        },
+        {
+          "text": "pounds",
+          "start": 4.24,
+          "end": 4.72
+        },
+        {
+          "text": "in",
+          "start": 4.72,
+          "end": 4.96
+        },
+        {
+          "text": "savings.",
+          "start": 4.96,
+          "end": 5.6
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "path": "assets/voice/l4.wav",
+      "duration_s": 9.771,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "text": "rest",
+          "start": 0.16,
+          "end": 0.48
+        },
+        {
+          "text": "is",
+          "start": 0.48,
+          "end": 0.64
+        },
+        {
+          "text": "the",
+          "start": 0.64,
+          "end": 0.88
+        },
+        {
+          "text": "mortgage",
+          "start": 0.88,
+          "end": 1.44
+        },
+        {
+          "text": "two",
+          "start": 1.76,
+          "end": 1.92
+        },
+        {
+          "text": "hundred",
+          "start": 2.08,
+          "end": 2.32
+        },
+        {
+          "text": "and",
+          "start": 2.32,
+          "end": 2.4
+        },
+        {
+          "text": "forty",
+          "start": 2.48,
+          "end": 2.88
+        },
+        {
+          "text": "five",
+          "start": 2.88,
+          "end": 3.2
+        },
+        {
+          "text": "thousand",
+          "start": 3.2,
+          "end": 3.68
+        },
+        {
+          "text": "seven",
+          "start": 3.84,
+          "end": 4.32
+        },
+        {
+          "text": "hundred",
+          "start": 4.32,
+          "end": 4.72
+        },
+        {
+          "text": "pounds,",
+          "start": 4.72,
+          "end": 5.6
+        },
+        {
+          "text": "and",
+          "start": 5.6,
+          "end": 5.84
+        },
+        {
+          "text": "most",
+          "start": 5.84,
+          "end": 6.16
+        },
+        {
+          "text": "lenders",
+          "start": 6.16,
+          "end": 6.8
+        },
+        {
+          "text": "stop",
+          "start": 6.8,
+          "end": 7.12
+        },
+        {
+          "text": "at",
+          "start": 7.12,
+          "end": 7.28
+        },
+        {
+          "text": "around",
+          "start": 7.28,
+          "end": 7.6
+        },
+        {
+          "text": "four",
+          "start": 7.6,
+          "end": 7.92
+        },
+        {
+          "text": "and",
+          "start": 7.92,
+          "end": 8.08
+        },
+        {
+          "text": "a",
+          "start": 8.08,
+          "end": 8.16
+        },
+        {
+          "text": "half",
+          "start": 8.16,
+          "end": 8.48
+        },
+        {
+          "text": "times",
+          "start": 8.48,
+          "end": 8.88
+        },
+        {
+          "text": "your",
+          "start": 8.88,
+          "end": 9.12
+        },
+        {
+          "text": "income.",
+          "start": 9.12,
+          "end": 9.68
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "path": "assets/voice/l5.wav",
+      "duration_s": 5.589,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "this",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "text": "household",
+          "start": 0.48,
+          "end": 1.12
+        },
+        {
+          "text": "needs",
+          "start": 1.12,
+          "end": 1.36
+        },
+        {
+          "text": "to",
+          "start": 1.36,
+          "end": 1.52
+        },
+        {
+          "text": "earn",
+          "start": 1.52,
+          "end": 2.24
+        },
+        {
+          "text": "fifty",
+          "start": 2.24,
+          "end": 2.72
+        },
+        {
+          "text": "four",
+          "start": 2.72,
+          "end": 3.04
+        },
+        {
+          "text": "thousand",
+          "start": 3.04,
+          "end": 3.6
+        },
+        {
+          "text": "six",
+          "start": 3.76,
+          "end": 4.08
+        },
+        {
+          "text": "hundred",
+          "start": 4.08,
+          "end": 4.48
+        },
+        {
+          "text": "pounds",
+          "start": 4.48,
+          "end": 4.96
+        },
+        {
+          "text": "a",
+          "start": 4.96,
+          "end": 5.04
+        },
+        {
+          "text": "year.",
+          "start": 5.04,
+          "end": 5.44
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "path": "assets/voice/l6.wav",
+      "duration_s": 6.101,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0,
+          "end": 0.32
+        },
+        {
+          "text": "test",
+          "start": 0.32,
+          "end": 0.56
+        },
+        {
+          "text": "all",
+          "start": 0.72,
+          "end": 1.04
+        },
+        {
+          "text": "100.",
+          "start": 1.04,
+          "end": 2
+        },
+        {
+          "text": "Only",
+          "start": 2,
+          "end": 2.4
+        },
+        {
+          "text": "about",
+          "start": 2.4,
+          "end": 2.64
+        },
+        {
+          "text": "44",
+          "start": 2.64,
+          "end": 3.2
+        },
+        {
+          "text": "earn",
+          "start": 3.44,
+          "end": 3.92
+        },
+        {
+          "text": "even",
+          "start": 4,
+          "end": 4.32
+        },
+        {
+          "text": "52,000",
+          "start": 4.32,
+          "end": 5.44
+        },
+        {
+          "text": "pounds.",
+          "start": 5.44,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "path": "assets/voice/l7.wav",
+      "duration_s": 6.251,
+      "words": [
+        {
+          "text": "And",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "only",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "text": "about",
+          "start": 0.48,
+          "end": 0.72
+        },
+        {
+          "text": "thirty",
+          "start": 0.72,
+          "end": 1.2
+        },
+        {
+          "text": "three",
+          "start": 1.2,
+          "end": 1.52
+        },
+        {
+          "text": "have",
+          "start": 1.52,
+          "end": 1.84
+        },
+        {
+          "text": "even",
+          "start": 1.84,
+          "end": 2.16
+        },
+        {
+          "text": "sixteen",
+          "start": 2.16,
+          "end": 2.64
+        },
+        {
+          "text": "thousand",
+          "start": 2.64,
+          "end": 3.12
+        },
+        {
+          "text": "pounds",
+          "start": 3.12,
+          "end": 3.6
+        },
+        {
+          "text": "saved.",
+          "start": 3.6,
+          "end": 4.32
+        },
+        {
+          "text": "To",
+          "start": 4.32,
+          "end": 4.64
+        },
+        {
+          "text": "buy,",
+          "start": 4.64,
+          "end": 5.12
+        },
+        {
+          "text": "you",
+          "start": 5.12,
+          "end": 5.36
+        },
+        {
+          "text": "need",
+          "start": 5.36,
+          "end": 5.68
+        },
+        {
+          "text": "both.",
+          "start": 5.68,
+          "end": 6.16
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "path": "assets/voice/l8.wav",
+      "duration_s": 9.984,
+      "words": [
+        {
+          "text": "At",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "today's",
+          "start": 0.24,
+          "end": 0.64
+        },
+        {
+          "text": "rates,",
+          "start": 0.64,
+          "end": 1.28
+        },
+        {
+          "text": "just",
+          "start": 1.28,
+          "end": 1.52
+        },
+        {
+          "text": "under",
+          "start": 1.52,
+          "end": 1.76
+        },
+        {
+          "text": "six",
+          "start": 1.76,
+          "end": 2.16
+        },
+        {
+          "text": "percent,",
+          "start": 2.16,
+          "end": 2.8
+        },
+        {
+          "text": "that",
+          "start": 2.8,
+          "end": 3.12
+        },
+        {
+          "text": "mortgage",
+          "start": 3.12,
+          "end": 3.76
+        },
+        {
+          "text": "costs",
+          "start": 3.76,
+          "end": 4.32
+        },
+        {
+          "text": "about",
+          "start": 4.32,
+          "end": 4.56
+        },
+        {
+          "text": "£1,579",
+          "start": 4.56,
+          "end": 7.12
+        },
+        {
+          "text": "a",
+          "start": 7.84,
+          "end": 8
+        },
+        {
+          "text": "month",
+          "start": 8,
+          "end": 8.32
+        },
+        {
+          "text": "for",
+          "start": 8.48,
+          "end": 8.72
+        },
+        {
+          "text": "25",
+          "start": 8.72,
+          "end": 9.2
+        },
+        {
+          "text": "years.",
+          "start": 9.36,
+          "end": 9.84
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "path": "assets/voice/l9.wav",
+      "duration_s": 4.096,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.32
+        },
+        {
+          "text": "for",
+          "start": 0.32,
+          "end": 0.48
+        },
+        {
+          "text": "most",
+          "start": 0.48,
+          "end": 0.72
+        },
+        {
+          "text": "households,",
+          "start": 0.72,
+          "end": 1.68
+        },
+        {
+          "text": "the",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "text": "average",
+          "start": 1.84,
+          "end": 2.32
+        },
+        {
+          "text": "home",
+          "start": 2.32,
+          "end": 2.64
+        },
+        {
+          "text": "isn't",
+          "start": 2.64,
+          "end": 3.12
+        },
+        {
+          "text": "average",
+          "start": 3.12,
+          "end": 3.52
+        },
+        {
+          "text": "at",
+          "start": 3.52,
+          "end": 3.68
+        },
+        {
+          "text": "all.",
+          "start": 3.68,
+          "end": 4
+        }
+      ]
+    }
+  ],
+  "music": {
+    "path": "assets/bgm/track.mp3",
+    "duration_s": 59,
+    "volume": 0.14
+  }
+}

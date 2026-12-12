@@ -1,0 +1,16 @@
+{
+  "_note": "Narration. {shown|spoken} shows the first part in captions and speaks the second. After editing: node pipeline/voice.mjs videos/hundred-households, then node pipeline/build.mjs videos/hundred-households",
+  "voice": { "provider": "kokoro", "id": "bm_george" },
+  "music": { "file": "assets/bgm/track.mp3", "volume": 0.14, "brief": "light curious pizzicato explainer, steady pulse, 100 bpm" },
+  "lines": [
+    { "id": "l1", "text": "Picture {100|one hundred} households in Britain. How many of them could buy the average home today?" },
+    { "id": "l2", "text": "The average UK home now costs {£273,000|two hundred and seventy-three thousand pounds}." },
+    { "id": "l3", "text": "A {10%|ten percent} deposit means {£27,300|twenty-seven thousand, three hundred pounds} in savings." },
+    { "id": "l4", "text": "The rest is the mortgage: {£245,700|two hundred and forty-five thousand, seven hundred pounds}. And most lenders stop at around {4.5|four and a half} times your income." },
+    { "id": "l5", "text": "So this household needs to earn about {£54,600|fifty-four thousand, six hundred pounds} a year." },
+    { "id": "l6", "text": "Now test all {100|one hundred}. Only about {44|forty-four} earn even {£52,000|fifty-two thousand pounds}." },
+    { "id": "l7", "text": "And only about {33|thirty-three} have even {£16,000|sixteen thousand pounds} saved. To buy, you need both." },
+    { "id": "l8", "text": "At today's rates, just under {6%|six percent}, that mortgage costs about {£1,579|one thousand, five hundred and seventy-nine pounds} a month, for {25|twenty-five} years." },
+    { "id": "l9", "text": "So for most households, the average home isn't average at all." }
+  ]
+}

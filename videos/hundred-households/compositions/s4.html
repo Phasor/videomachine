@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #5B7FE8; font-family: "Montserrat", sans-serif; }
+    .s4-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; --sw: 5px; --ink: #151515; }
+    .s4-ln { stroke: var(--ink); stroke-width: var(--sw); vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+    .s4-ln2 { stroke: var(--ink); stroke-width: calc(var(--sw) * 0.7); vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+    .s4-t { font-family: "Montserrat", sans-serif; font-weight: 900; fill: #151515; }
+    .s4-h { position: absolute; font-weight: 900; color: #151515; line-height: 1; white-space: nowrap; }
+      .s4-h { color: #FFFFFF; }
+      #s4-every { left: 760px; top: 296px; font-size: 62px; }
+      #s4-num { left: 748px; top: 372px; font-size: 270px; letter-spacing: -0.03em; color: #FFE14A; text-shadow: 9px 0px 0 #151515, 8.693px 2.329px 0 #151515, 7.794px 4.5px 0 #151515, 6.364px 6.364px 0 #151515, 4.5px 7.794px 0 #151515, 2.329px 8.693px 0 #151515, 0px 9px 0 #151515, -2.329px 8.693px 0 #151515, -4.5px 7.794px 0 #151515, -6.364px 6.364px 0 #151515, -7.794px 4.5px 0 #151515, -8.693px 2.329px 0 #151515, -9px 0px 0 #151515, -8.693px -2.329px 0 #151515, -7.794px -4.5px 0 #151515, -6.364px -6.364px 0 #151515, -4.5px -7.794px 0 #151515, -2.329px -8.693px 0 #151515, 0px -9px 0 #151515, 2.329px -8.693px 0 #151515, 4.5px -7.794px 0 #151515, 6.364px -6.364px 0 #151515, 7.794px -4.5px 0 #151515, 8.693px -2.329px 0 #151515, 8px 12px 0 #151515; }
+      #s4-ticks { left: 760px; top: 692px; display: flex; gap: 10px; }
+      .s4-tick { display: block; width: 30px; height: 30px; border: 5px solid #151515; border-radius: 7px; background: #FFFFFF; }
+      #s4-sub { left: 760px; top: 752px; font-size: 32px; font-weight: 700; }
+      #s4-f1 { left: 760px; top: 348px; font-size: 56px; }
+      #s4-f2 { left: 760px; top: 436px; font-size: 100px; }
+      #s4-f3 { left: 760px; top: 566px; font-size: 100px; }
+      #s4-f3 b { display: inline-block; background: #FFE14A; color: #151515; padding: 6px 24px; border-radius: 20px; border: 7px solid #151515; }
+      #s4-src { left: 150px; top: 44px; font-size: 28px; font-weight: 700; }
+      .s4-w { display: inline-block; }
+  </style>
+  <div id="root" data-composition-id="s4" data-width="1920" data-height="1080">
+    <svg id="s4-svg" class="s4-svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="--sw: 7px">
+        <defs>
+        <symbol id="s4-house" viewBox="0 0 120 120" overflow="visible">
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:var(--sw);vector-effect:non-scaling-stroke" x="80" y="20" width="14" height="30" fill="var(--roof)" />
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:var(--sw);vector-effect:non-scaling-stroke" x="18" y="56" width="84" height="54" fill="var(--wall)" />
+          <polygon stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:var(--sw);vector-effect:non-scaling-stroke" points="8,58 60,14 112,58" fill="var(--roof)" />
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:calc(var(--sw) * 0.7);vector-effect:non-scaling-stroke" x="51" y="78" width="18" height="32" fill="var(--door)" />
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:calc(var(--sw) * 0.7);vector-effect:non-scaling-stroke" x="27" y="68" width="16" height="16" fill="var(--win)" />
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:calc(var(--sw) * 0.7);vector-effect:non-scaling-stroke" x="77" y="68" width="16" height="16" fill="var(--win)" />
+        </symbol>
+        </defs>
+        <g id="s4-houseg"><use href="#s4-house" x="150" y="310" width="520" height="520" style="--wall:#FFFFFF;--roof:#FFE14A;--door:#E08D74;--win:#DDF1F8" /></g>
+      </svg>
+      <div id="s4-every" class="s4-h">EVERY MONTH</div>
+      <div id="s4-num" class="s4-h">£0</div>
+      <div id="s4-ticks" class="s4-h"><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i><i class="s4-tick"></i></div>
+      <div id="s4-sub" class="s4-h">£245,700 REPAID OVER 25 YEARS AT 5.97% · ILLUSTRATIVE</div>
+      <div id="s4-f1" class="s4-h"><span class="s4-w s4-f1w">FOR</span> <span class="s4-w s4-f1w">MOST</span> <span class="s4-w s4-f1w">HOUSEHOLDS</span></div>
+      <div id="s4-f2" class="s4-h"><span class="s4-w s4-f2w">THE</span> <span class="s4-w s4-f2w">AVERAGE</span> <span class="s4-w s4-f2w">HOME</span></div>
+      <div id="s4-f3" class="s4-h"><span class="s4-w s4-f3w">ISN'T</span> <b class="s4-w s4-f3w">AVERAGE</b></div>
+      <div id="s4-src" class="s4-h">SOURCES: UK HOUSE PRICE INDEX SEP 2026 · DWP FAMILY RESOURCES SURVEY 2024–25 · MONEYFACTS DEC 2026</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const cam = (cx, cy, s, sx = 960, sy = 500) => ({ x: sx - cx * s, y: sy - cy * s, scale: s });
+      const wordsIn = (sel, at, gap = 0.08) =>
+        tl.fromTo(sel, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, stagger: gap, ease: "power2.out" }, at);
+      const C = {"D":18.034,"monthly":1579,"L8":0.246,"costs":4.006,"month":8.246,"n25":8.966,"L9":10.73,"most":11.21,"avg":12.57,"isnt":13.37};
+        const fmt = (n) => "£" + Math.round(n).toLocaleString("en-GB");
+        tl.fromTo("#s4-houseg", { scale: 0.5, opacity: 0, transformOrigin: "50% 100%" }, { scale: 1, opacity: 1, duration: 0.6, ease: "back.out(1.6)" }, 0.05);
+        tl.fromTo("#s4-every", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, C.L8 + 0.1);
+        const num = document.querySelector("#s4-num");
+        const o = { v: 0 };
+        tl.fromTo("#s4-num", { opacity: 0 }, { opacity: 1, duration: 0.12 }, C.costs - 0.1);
+        tl.fromTo(o, { v: 0 }, { v: C.monthly, duration: 1.3, ease: "power2.out", onUpdate: () => { num.textContent = fmt(o.v); } }, C.costs - 0.1);
+        tl.fromTo("#s4-sub", { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, C.month);
+        tl.fromTo(".s4-tick", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, backgroundColor: "#FFE14A", duration: 0.2, stagger: 0.045, ease: "back.out(2)" }, C.n25 - 0.3);
+        tl.to(["#s4-every", "#s4-num", "#s4-ticks", "#s4-sub"], { opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in" }, C.L9 - 0.15);
+        wordsIn(".s4-f1w", C.most - 0.25);
+        wordsIn(".s4-f2w", C.avg - 0.2, 0.1);
+        tl.fromTo(".s4-f3w", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.3, stagger: 0.22, ease: "expo.out" }, C.isnt - 0.05);
+        tl.fromTo("#s4-src", { opacity: 0 }, { opacity: 0.92, duration: 0.4, ease: "power1.out" }, C.L9 + 0.1);
+      window.__timelines["s4"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,11 @@
+node_modules/
+renders/
+.hyperframes/
+.media/
+__pycache__/
+*.pyc
+.env
+.env.*
+.claude/settings.local.json
+# Catalog music is licensed to the account that fetched it: not redistributed here
+assets/bgm/

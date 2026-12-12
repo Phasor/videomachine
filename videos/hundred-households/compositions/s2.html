@@ -1,0 +1,143 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #EDEAF7; font-family: "Montserrat", sans-serif; }
+    .s2-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; --sw: 5px; --ink: #151515; }
+    .s2-ln { stroke: var(--ink); stroke-width: var(--sw); vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+    .s2-ln2 { stroke: var(--ink); stroke-width: calc(var(--sw) * 0.7); vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+    .s2-t { font-family: "Montserrat", sans-serif; font-weight: 900; fill: #151515; }
+    .s2-h { position: absolute; font-weight: 900; color: #151515; line-height: 1; white-space: nowrap; }
+      .s2-sm { font-size: 38px; }
+      .s2-white { fill: #FFFFFF; stroke: #151515; stroke-width: 12px; paint-order: stroke fill; stroke-linejoin: round; }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1920" data-height="1080">
+    <svg id="s2-svg" class="s2-svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="--sw: 6px">
+        <defs>
+        <symbol id="s2-house" viewBox="0 0 120 120" overflow="visible">
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:var(--sw);vector-effect:non-scaling-stroke" x="80" y="20" width="14" height="30" fill="var(--roof)" />
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:var(--sw);vector-effect:non-scaling-stroke" x="18" y="56" width="84" height="54" fill="var(--wall)" />
+          <polygon stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:var(--sw);vector-effect:non-scaling-stroke" points="8,58 60,14 112,58" fill="var(--roof)" />
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:calc(var(--sw) * 0.7);vector-effect:non-scaling-stroke" x="51" y="78" width="18" height="32" fill="var(--door)" />
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:calc(var(--sw) * 0.7);vector-effect:non-scaling-stroke" x="27" y="68" width="16" height="16" fill="var(--win)" />
+          <rect stroke="var(--ink)" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:calc(var(--sw) * 0.7);vector-effect:non-scaling-stroke" x="77" y="68" width="16" height="16" fill="var(--win)" />
+        </symbol>
+          <clipPath id="s2-hclip"><polygon points="645.4,457.9 960,191.7 1274.6,457.9 1214.1,457.9 1214.1,772.5 705.9,772.5 705.9,457.9" /></clipPath>
+        </defs>
+        <g id="s2-cam">
+          <rect x="-8000" y="-8000" width="18000" height="8700" fill="#EDEAF7" />
+          <rect x="-8000" y="700" width="18000" height="140" fill="#D6D1E6" />
+          <rect x="-8000" y="840" width="18000" height="6000" fill="#C7C1DB" />
+          <line class="s2-ln" x1="-8000" x2="10000" y1="840" y2="840" />
+          <!-- clouds -->
+          <g fill="#FFFFFF"><path class="s2-ln" d="M-760 120 q10 -60 80 -50 q30 -60 110 -30 q70 -20 80 40 q50 10 30 50 h-290 q-50 -10 -10 -10 z" />
+          <path class="s2-ln" d="M1560 -60 q10 -50 70 -40 q30 -50 100 -25 q60 -15 70 35 q40 10 25 40 h-250 q-40 -5 -15 -10 z" /></g>
+          <!-- tree and hedge -->
+          <rect class="s2-ln" x="-640" y="470" width="40" height="250" fill="#9A6B4B" />
+          <circle class="s2-ln" cx="-620" cy="400" r="130" fill="#8FC48A" />
+          <path class="s2-ln" d="M-1500 772 v-95 q0 -45 45 -45 h1390 q45 0 45 45 v95 z" fill="#A9CFA0" />
+          <path class="s2-ln2" d="M-1300 680 q20 -18 40 0 M-900 700 q20 -18 40 0 M-480 672 q20 -18 40 0 M-200 705 q20 -18 40 0" fill="none" />
+          <line class="s2-ln" x1="-8000" x2="10000" y1="772.5" y2="772.5" />
+          <!-- the house -->
+          <use id="s2-house" href="#s2-house" x="597" y="107" width="726" height="726" style="--wall:#F6E3B8;--roof:#5F6B7A;--door:#2E8B57;--win:#DDF1F8" />
+          <g clip-path="url(#s2-hclip)">
+            <rect id="s2-mort" x="597" y="191.7" width="726" height="522.72" fill="#5B7FE8" />
+            <rect id="s2-dep" x="597" y="714.42" width="726" height="58.08" fill="#FFE14A" />
+            <line id="s2-depline" class="s2-ln" x1="597" x2="1323" y1="714.42" y2="714.42" />
+            <line class="s2-ln s2-div" x1="705.9" x2="1214.1" y1="598.26" y2="598.26" style="--ink:#FFFFFF" /><line class="s2-ln s2-div" x1="705.9" x2="1214.1" y1="482.1" y2="482.1" style="--ink:#FFFFFF" /><line class="s2-ln s2-div" x1="705.9" x2="1214.1" y1="365.94" y2="365.94" style="--ink:#FFFFFF" /><line class="s2-ln s2-div" x1="705.9" x2="1214.1" y1="249.78" y2="249.78" style="--ink:#FFFFFF" />
+          </g>
+          <polygon id="s2-outline" class="s2-ln" points="645.4,457.9 960,191.7 1274.6,457.9 1214.1,457.9 1214.1,772.5 705.9,772.5 705.9,457.9" fill="none" />
+          <text id="s2-x45" class="s2-t s2-white" x="960" y="513.06" text-anchor="middle" font-size="60">4.5× INCOME</text>
+          <!-- price tag -->
+          <g transform="translate(1167 300)"><g id="s2-tag">
+            <path class="s2-ln" d="M0 0 L46 -52 H372 V52 H46 Z" fill="#FFE14A" />
+            <circle class="s2-ln2" cx="36" cy="0" r="9" fill="#FFFFFF" />
+            <text class="s2-t" x="212" y="24" text-anchor="middle" font-size="66">£273,000</text>
+          </g></g>
+          <!-- labels beside the house -->
+          <g id="s2-mlabel"><line class="s2-ln" x1="1226.1" x2="1268" y1="455" y2="455" />
+            <text class="s2-t s2-sm" x="1284" y="440">MORTGAGE</text>
+            <text class="s2-t" x="1284" y="520" font-size="80">£245,700</text></g>
+          <g id="s2-dlabel"><line class="s2-ln" x1="1226.1" x2="1268" y1="742.42" y2="742.42" />
+            <text class="s2-t s2-sm" x="1284" y="756.42">DEPOSIT</text></g>
+          <!-- the savings jar -->
+          <g transform="translate(150 630)">
+            <g id="s2-jar">
+              <rect class="s2-ln" x="-66" y="0" width="132" height="172" rx="22" fill="#DDF1F8" />
+              <g id="s2-coins"><ellipse class="s2-ln2 s2-coin" cx="0" cy="150" rx="44" ry="11" fill="#FFE14A" /><ellipse class="s2-ln2 s2-coin" cx="0" cy="130" rx="44" ry="11" fill="#FFE14A" /><ellipse class="s2-ln2 s2-coin" cx="0" cy="110" rx="44" ry="11" fill="#FFE14A" /><ellipse class="s2-ln2 s2-coin" cx="0" cy="90" rx="44" ry="11" fill="#FFE14A" /><ellipse class="s2-ln2 s2-coin" cx="0" cy="70" rx="44" ry="11" fill="#FFE14A" /><ellipse class="s2-ln2 s2-coin" cx="0" cy="50" rx="44" ry="11" fill="#FFE14A" /></g>
+              <rect class="s2-ln" x="-66" y="0" width="132" height="172" rx="22" fill="none" />
+              <rect class="s2-ln" x="-52" y="-20" width="104" height="24" rx="8" fill="#B9B4C9" />
+            </g>
+            <g id="s2-jlabel">
+              <text class="s2-t" x="250" y="-150" text-anchor="middle" font-size="40">10% DEPOSIT</text>
+              <text class="s2-t" x="250" y="-62" text-anchor="middle" font-size="88">£27,300</text>
+              <path class="s2-ln" d="M150 -34 Q110 -30 78 -8" fill="none" />
+            </g>
+          </g>
+          <!-- the person -->
+          <g transform="translate(-275 230) scale(1.25)">
+            <rect class="s2-ln" x="54" y="434" width="46" height="22" rx="11" fill="#2A2A2E" />
+            <rect class="s2-ln" x="100" y="434" width="46" height="22" rx="11" fill="#2A2A2E" />
+            <path class="s2-ln" d="M68 296 L64 440 H97 L100 320 L103 440 H136 L132 296 Z" fill="#7C8742" />
+            <path class="s2-ln" d="M52 172 Q100 150 148 172 L156 304 Q100 318 44 304 Z" fill="#D4D4DA" />
+            <rect class="s2-ln" x="89" y="134" width="22" height="30" fill="#F6CDAE" />
+            <ellipse class="s2-ln" cx="100" cy="100" rx="44" ry="48" fill="#F6CDAE" />
+            <g fill="#4A2F1D"><circle class="s2-ln" cx="58" cy="88" r="17" /><circle class="s2-ln" cx="142" cy="88" r="17" />
+              <circle class="s2-ln" cx="64" cy="64" r="20" /><circle class="s2-ln" cx="136" cy="64" r="20" />
+              <circle class="s2-ln" cx="82" cy="48" r="21" /><circle class="s2-ln" cx="118" cy="48" r="21" /><circle class="s2-ln" cx="100" cy="42" r="20" />
+              <circle cx="100" cy="62" r="26" /><circle cx="78" cy="66" r="18" /><circle cx="122" cy="66" r="18" /></g>
+            <rect class="s2-ln2" x="66" y="92" width="28" height="21" rx="6" fill="#FFFFFF" fill-opacity="0.35" />
+            <rect class="s2-ln2" x="106" y="92" width="28" height="21" rx="6" fill="#FFFFFF" fill-opacity="0.35" />
+            <line class="s2-ln2" x1="94" x2="106" y1="100" y2="100" />
+            <circle cx="80" cy="103" r="3.2" fill="#151515" /><circle cx="120" cy="103" r="3.2" fill="#151515" />
+            <path class="s2-ln2" d="M87 126 Q100 136 113 126" fill="none" />
+            <path class="s2-ln" d="M53 176 Q28 214 36 252 L60 276 L78 262 L62 240 Q58 212 68 190 Z" fill="#D4D4DA" />
+            <path class="s2-ln" d="M147 176 Q172 214 164 252 L140 276 L122 262 L138 240 Q142 212 132 190 Z" fill="#D4D4DA" />
+            <g id="s2-slip">
+              <rect class="s2-ln" x="42" y="204" width="116" height="74" rx="4" fill="#FFFFFF" />
+              <text class="s2-t" x="100" y="238" text-anchor="middle" font-size="22">£54,600</text>
+              <text class="s2-t" x="100" y="254" text-anchor="middle" font-size="10.5" data-layout-ignore>A YEAR, BEFORE TAX</text>
+              <line class="s2-ln2" x1="52" x2="148" y1="262" y2="262" style="--ink:#B9B4C9" />
+              <line class="s2-ln2" x1="52" x2="120" y1="270" y2="270" style="--ink:#B9B4C9" />
+            </g>
+            <circle class="s2-ln" cx="52" cy="266" r="12" fill="#F6CDAE" /><circle class="s2-ln" cx="148" cy="266" r="12" fill="#F6CDAE" />
+          </g>
+        </g>
+      </svg>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const cam = (cx, cy, s, sx = 960, sy = 500) => ({ x: sx - cx * s, y: sy - cy * s, scale: s });
+      const wordsIn = (sel, at, gap = 0.08) =>
+        tl.fromTo(sel, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, stagger: gap, ease: "power2.out" }, at);
+      const C = {"D":28.4,"price":2.49,"L3":5.895,"deposit":6.855,"dep27":8.055,"L4":12.034,"mortgage":12.914,"m245":13.474,"four":19.634,"L5":22.305,"earn":23.825,"n54":24.903};
+        const pop = (sel, at, d = 0.45) => tl.fromTo(sel, { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: d, ease: "back.out(1.7)" }, at);
+        const move = (c, at, d = 0.95, ease = "power2.inOut") => tl.to("#s2-cam", { ...c, duration: d, ease: ease, force3D: false }, at);
+        gsap.set("#s2-cam", { svgOrigin: "0 0" });
+        // arrive from the push-in, settle on the wide shot
+        tl.fromTo("#s2-cam", cam(960, 500, 1), { ...cam(600, 470, 0.9), duration: 1.1, ease: "power3.out", force3D: false }, 0);
+        tl.fromTo("#s2-tag", { rotation: -80, opacity: 0, transformOrigin: "0% 50%" }, { rotation: 5, opacity: 1, duration: 0.75, ease: "back.out(1.8)" }, C.price - 0.2);
+        // the deposit
+        move(cam(60, 590, 1.2), C.L3 - 0.25);
+        pop("#s2-jar", C.deposit - 0.1);
+        tl.fromTo(".s2-coin", { y: -330, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, stagger: 0.13, ease: "bounce.out" }, C.deposit + 0.3);
+        tl.fromTo("#s2-jlabel", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, C.dep27 - 0.1);
+        // the mortgage fills the house
+        move(cam(1010, 480, 0.9), C.L4 - 0.3);
+        tl.fromTo("#s2-dep", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.4, ease: "power3.out" }, C.L4 + 0.15);
+        tl.fromTo("#s2-depline", { opacity: 0 }, { opacity: 1, duration: 0.1 }, C.L4 + 0.5);
+        tl.fromTo("#s2-dlabel", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, C.L4 + 0.4);
+        tl.fromTo("#s2-mort", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: Math.max(1, C.four - 0.5 - C.mortgage), ease: "power1.inOut" }, C.mortgage - 0.1);
+        tl.fromTo("#s2-mlabel", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, C.m245 - 0.1);
+        tl.fromTo(".s2-div", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.3, stagger: 0.09, ease: "power3.out" }, C.four - 0.15);
+        tl.fromTo("#s2-x45", { opacity: 0, scale: 1.5, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "expo.out" }, C.four + 0.2);
+        // the income it needs
+        tl.to("#s2-jlabel", { opacity: 0, duration: 0.25, ease: "power1.in" }, C.L5 - 0.35);
+        move(cam(-150, 540, 1.35), C.L5 - 0.3);
+        pop("#s2-slip", C.earn - 0.05, 0.4);
+        move(cam(-150, 482, 2.5), C.n54 - 0.15, 1.1);
+        // pull back out to the street
+        move(cam(960, 482, 0.25), C.D - 0.4, 0.4, "power3.in");
+      window.__timelines["s2"] = tl;
+    })();
+  </script>
+</template>

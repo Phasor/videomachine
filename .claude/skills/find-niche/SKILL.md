@@ -1,0 +1,52 @@
+---
+name: find-niche
+description: Phase 1 of the video pipeline. Compare candidate YouTube niches on demand, competition, ad value and how well they suit animated fact-based explainers, and record the chosen niche. Use when asked to find, choose, compare or validate a YouTube niche or channel direction.
+---
+
+# Find a niche
+
+Output: `channel/niche.md`, the one niche the channel commits to, with the evidence. Phase 2 (`/video-ideas`) reads it.
+
+## 1. Candidates
+
+Start from what the person says they know or care about; add candidates until there are 4 to 6. A good candidate for this pipeline is:
+
+- **explainable with numbers or steps**: the scenes are drawn in code (charts, counters, maps, simple cartoon objects), so topics that need real footage or faces are a poor fit;
+- **backed by public data**: official statistics, filings, published research;
+- **repeatable**: at least 30 distinct video questions, not one viral topic;
+- **worth advertising against**: finance, business, tech, careers, property and health pay more per view than entertainment. Get current ad-rate (RPM) ranges from a web search and cite them; do not quote them from memory.
+
+## 2. Measure each one
+
+For each candidate, pick 3 queries a viewer would type and run:
+
+```bash
+python pipeline/research/yt_research.py "<q1>" "<q2>" "<q3>" --days 30 --per-query 12 --out research/<date>-niche-<name>.md
+```
+
+Read the "By query" table:
+
+- **Median views/day**: demand.
+- **Small channels (<20k subs) with 5,000+ views** and **best outlier**: whether a new channel can break in. A niche where only large channels get views is closed to a new entrant, however big it is.
+
+Then open the top outliers and note the format (length, animated or presenter, title pattern). If the winners are all personalities on camera, an animated channel is unproven there: say so.
+
+## 3. Compare and recommend
+
+One table, a row per candidate: demand, openness to small channels, ad value (with source), data availability, fit for coded animation, risks (advice that needs care such as finance, health or legal; news that goes stale; topics YouTube restricts). Recommend one niche and one runner-up, with the reason in a sentence each. The person chooses.
+
+## 4. Record it
+
+Write `channel/niche.md`:
+
+- the niche in one line, and who watches;
+- the channel's promise (what every video does for the viewer);
+- 5 to 8 seed queries for phase 2;
+- title patterns that are working, with example links;
+- trusted data sources for this niche;
+- the house style in one paragraph (see `videos/hundred-households` for the current look);
+- the research files this was based on, and the date.
+
+## Limits to state
+
+Search results are a sample; subscriber counts are rounded; a 30-day window can be skewed by one news event, so re-run with `--days 90` before committing. YouTube limits monetisation of mass-produced, repetitive content: the niche must allow each video its own research and visuals.

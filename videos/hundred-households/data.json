@@ -1,0 +1,19 @@
+{
+  "price": 273000,
+  "depositPct": 10,
+  "lti": 4.5,
+  "incomeCut": 52000,
+  "incomeShare": 44,
+  "savingsCut": 16000,
+  "savingsShare": 33,
+  "rate": 5.97,
+  "termYears": 25,
+  "sources": {
+    "price": "HM Land Registry / ONS UK House Price Index, September 2026 (published 18 Nov 2026): UK average £273,000. https://www.gov.uk/government/statistics/uk-house-price-index-for-september-2026/uk-house-price-index-summary-september-2026",
+    "lti": "Rightmove buyer guide: 'Most lenders cap mortgage borrowing at around 4.5 times your income, but this can vary'. https://www.rightmove.co.uk/guides/buyer/mortgages-and-financing/how-much-can-i-borrow-with-a-mortgage/ (regulator definition of high LTI = 4.5x: https://www.bankofengland.co.uk/prudential-regulation/publication/2026/october/high-loan-to-income-lending-policy-statement)",
+    "incomeShare": "DWP Family Resources Survey FY2024-25, Table 2.5: sum of rounded bands for gross household income of £1,000 a week (£52,000 a year) or more = about 44%. https://www.gov.uk/government/statistics/family-resources-survey-financial-year-2024-to-2025",
+    "savingsShare": "DWP Family Resources Survey FY2024-25, Table 7.9: sum of rounded bands for household savings and investments of £16,000 or more = about 33%. Same release.",
+    "rate": "Moneyfacts average 2-year fixed rate at the start of December 2026: 5.97%. https://moneyfactscompare.co.uk/news/mortgages/ominous-outlook-for-mortgage-market/",
+    "derived": "Deposit, mortgage, income needed (mortgage / 4.5) and the monthly payment (25-year repayment at 5.97%) are arithmetic from the figures above, shown as illustrative. The income and savings shares are separate distributions and are not combined."
+  }
+}
