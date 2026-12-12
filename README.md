@@ -35,6 +35,8 @@ channel/            the chosen niche and idea lists (created by phases 1 and 2)
 
 - Node.js 22+, FFmpeg, Chrome, Python 3.
 - `python -m pip install -U yt-dlp kokoro-onnx soundfile`
+- Script-writing skills used by `make-video` (third-party, MIT): `npx skills add thecraighewitt/skills --skill hook-writing --skill script-structure -g` and `npx skills add cdeistopened/skill-stack --skill youtube-scriptwriting -g`
+- Keys go in `.env` (never committed): `YOUTUBE_API_KEY` for larger research samples, `ELEVENLABS_API_KEY` for the ElevenLabs voice
 - `npx hyperframes skills update` (HyperFrames skills for the coding agent), then `npx hyperframes doctor`.
 - `npx hyperframes models install parakeet` (local transcription, used for caption timing).
 

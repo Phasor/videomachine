@@ -78,7 +78,7 @@ Flat cartoon infographic: thick dark outlines, pastel fills, lilac ground, one y
 ## Voice
 
 - **While testing (owner's decision, 2026-12-12): the free local voice.** In each video's `script.json`: `"voice": { "provider": "kokoro", "id": "bm_george" }`. Free and unlimited. Spell numbers out with `{shown|spoken}` markup.
-- **For published videos: ElevenLabs, Nathaniel**, voice id `AeRdCCKzvd23BpJoofzx`: `"voice": { "provider": "elevenlabs", "id": "AeRdCCKzvd23BpJoofzx" }`. Works through the pipeline (sample: `channel/voice/sample-nathaniel.wav`). Needs `ELEVENLABS_API_KEY` in `.env`. The account is on the Starter plan, about 37,000 characters a month, which is two to three 15-minute videos; publishing 3 to 4 a week needs a larger plan. Do not voice a full script with ElevenLabs without the owner's go-ahead.
+- **For published videos: ElevenLabs, Nathaniel**, voice id `AeRdCCKzvd23BpJoofzx`: `"voice": { "provider": "elevenlabs", "id": "AeRdCCKzvd23BpJoofzx" }`. Uses the Turbo v2.5 model (`eleven_turbo_v2_5`), which costs half the characters of the standard model; the owner chose it by ear on 2026-12-12 (samples in `channel/voice/`). Needs `ELEVENLABS_API_KEY` in `.env`. The account is on the Starter plan, about 37,000 characters a month, which is two to three 15-minute videos; publishing 3 to 4 a week needs a larger plan. Do not voice a full script with ElevenLabs without the owner's go-ahead.
 - ElevenLabs' built-in voices (George, Daniel) use the same paid allowance as Nathaniel, so they save nothing.
 ## Risks to manage
 

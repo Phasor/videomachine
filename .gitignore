@@ -8,4 +8,14 @@ __pycache__/
 .env.*
 .claude/settings.local.json
 # Catalog music is licensed to the account that fetched it: not redistributed here
-assets/bgm/
+**/assets/bgm/
+
+# Transcripts of other people's videos are for study only and are not redistributed; the analysis file is kept
+research/transcripts/*
+!research/transcripts/ANALYSIS.md
+
+# Regenerated or only needed while choosing: kept on this computer, not in the repository
+**/assets/voice/
+channel/voice/*.wav
+channel/character/options*
+research/*.json

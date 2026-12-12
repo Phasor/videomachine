@@ -1,0 +1,3536 @@
+{
+  "provider": "elevenlabs",
+  "voice": "AeRdCCKzvd23BpJoofzx",
+  "lines": [
+    {
+      "id": "l1",
+      "path": "assets/voice/l1.wav",
+      "duration_s": 2.415,
+      "words": [
+        {
+          "text": "Eighty-six",
+          "start": 0,
+          "end": 0.534
+        },
+        {
+          "text": "thousand,",
+          "start": 0.592,
+          "end": 1.091
+        },
+        {
+          "text": "eight",
+          "start": 1.126,
+          "end": 1.3
+        },
+        {
+          "text": "hundred",
+          "start": 1.335,
+          "end": 1.602
+        },
+        {
+          "text": "pounds.",
+          "start": 1.637,
+          "end": 2.415
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "path": "assets/voice/l2.wav",
+      "duration_s": 6.594,
+      "words": [
+        {
+          "text": "That's",
+          "start": 0,
+          "end": 0.313
+        },
+        {
+          "text": "the",
+          "start": 0.36,
+          "end": 0.43
+        },
+        {
+          "text": "pension",
+          "start": 0.476,
+          "end": 0.836
+        },
+        {
+          "text": "of",
+          "start": 0.882,
+          "end": 0.94
+        },
+        {
+          "text": "the",
+          "start": 0.987,
+          "end": 1.057
+        },
+        {
+          "text": "person",
+          "start": 1.103,
+          "end": 1.44
+        },
+        {
+          "text": "in",
+          "start": 1.474,
+          "end": 1.544
+        },
+        {
+          "text": "the",
+          "start": 1.579,
+          "end": 1.649
+        },
+        {
+          "text": "middle,",
+          "start": 1.683,
+          "end": 2.218
+        },
+        {
+          "text": "out",
+          "start": 2.601,
+          "end": 2.821
+        },
+        {
+          "text": "of",
+          "start": 2.879,
+          "end": 2.949
+        },
+        {
+          "text": "everyone",
+          "start": 3.042,
+          "end": 3.611
+        },
+        {
+          "text": "in",
+          "start": 3.68,
+          "end": 3.773
+        },
+        {
+          "text": "Britain",
+          "start": 3.843,
+          "end": 4.156
+        },
+        {
+          "text": "aged",
+          "start": 4.226,
+          "end": 4.505
+        },
+        {
+          "text": "fifty-five",
+          "start": 4.621,
+          "end": 5.375
+        },
+        {
+          "text": "to",
+          "start": 5.41,
+          "end": 5.503
+        },
+        {
+          "text": "sixty-four.",
+          "start": 5.573,
+          "end": 6.594
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "path": "assets/voice/l3.wav",
+      "duration_s": 5.341,
+      "words": [
+        {
+          "text": "Turned",
+          "start": 0,
+          "end": 0.383
+        },
+        {
+          "text": "into",
+          "start": 0.43,
+          "end": 0.615
+        },
+        {
+          "text": "an",
+          "start": 0.685,
+          "end": 0.743
+        },
+        {
+          "text": "income",
+          "start": 0.789,
+          "end": 1.115
+        },
+        {
+          "text": "for",
+          "start": 1.161,
+          "end": 1.277
+        },
+        {
+          "text": "life,",
+          "start": 1.347,
+          "end": 1.834
+        },
+        {
+          "text": "it",
+          "start": 2.159,
+          "end": 2.287
+        },
+        {
+          "text": "pays",
+          "start": 2.334,
+          "end": 2.566
+        },
+        {
+          "text": "about",
+          "start": 2.624,
+          "end": 2.868
+        },
+        {
+          "text": "a",
+          "start": 2.914,
+          "end": 2.949
+        },
+        {
+          "text": "hundred",
+          "start": 3.042,
+          "end": 3.355
+        },
+        {
+          "text": "and",
+          "start": 3.39,
+          "end": 3.471
+        },
+        {
+          "text": "twenty-five",
+          "start": 3.518,
+          "end": 4.18
+        },
+        {
+          "text": "pounds",
+          "start": 4.238,
+          "end": 4.563
+        },
+        {
+          "text": "a",
+          "start": 4.609,
+          "end": 4.632
+        },
+        {
+          "text": "week.",
+          "start": 4.69,
+          "end": 5.341
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "path": "assets/voice/l4.wav",
+      "duration_s": 3.529,
+      "words": [
+        {
+          "text": "And",
+          "start": 0,
+          "end": 0.163
+        },
+        {
+          "text": "that",
+          "start": 0.221,
+          "end": 0.372
+        },
+        {
+          "text": "middle",
+          "start": 0.464,
+          "end": 0.778
+        },
+        {
+          "text": "number",
+          "start": 0.824,
+          "end": 1.149
+        },
+        {
+          "text": "is",
+          "start": 1.219,
+          "end": 1.312
+        },
+        {
+          "text": "hiding",
+          "start": 1.382,
+          "end": 1.741
+        },
+        {
+          "text": "two",
+          "start": 1.834,
+          "end": 2.078
+        },
+        {
+          "text": "very",
+          "start": 2.171,
+          "end": 2.392
+        },
+        {
+          "text": "different",
+          "start": 2.45,
+          "end": 2.775
+        },
+        {
+          "text": "people.",
+          "start": 2.821,
+          "end": 3.529
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "path": "assets/voice/l5.wav",
+      "duration_s": 5.805,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.197
+        },
+        {
+          "text": "who",
+          "start": 0.244,
+          "end": 0.383
+        },
+        {
+          "text": "are",
+          "start": 0.464,
+          "end": 0.615
+        },
+        {
+          "text": "they,",
+          "start": 0.65,
+          "end": 1.01
+        },
+        {
+          "text": "and",
+          "start": 1.393,
+          "end": 1.533
+        },
+        {
+          "text": "what",
+          "start": 1.614,
+          "end": 1.776
+        },
+        {
+          "text": "can",
+          "start": 1.823,
+          "end": 1.95
+        },
+        {
+          "text": "each",
+          "start": 2.043,
+          "end": 2.252
+        },
+        {
+          "text": "of",
+          "start": 2.287,
+          "end": 2.345
+        },
+        {
+          "text": "them",
+          "start": 2.392,
+          "end": 2.519
+        },
+        {
+          "text": "actually",
+          "start": 2.601,
+          "end": 2.984
+        },
+        {
+          "text": "afford?",
+          "start": 3.03,
+          "end": 3.657
+        },
+        {
+          "text": "Let's",
+          "start": 4.609,
+          "end": 4.818
+        },
+        {
+          "text": "do",
+          "start": 4.865,
+          "end": 4.957
+        },
+        {
+          "text": "the",
+          "start": 5.016,
+          "end": 5.085
+        },
+        {
+          "text": "maths.",
+          "start": 5.132,
+          "end": 5.805
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "path": "assets/voice/l6.wav",
+      "duration_s": 5.666,
+      "words": [
+        {
+          "text": "Start",
+          "start": 0,
+          "end": 0.441
+        },
+        {
+          "text": "with",
+          "start": 0.499,
+          "end": 0.639
+        },
+        {
+          "text": "a",
+          "start": 0.673,
+          "end": 0.697
+        },
+        {
+          "text": "line-up.",
+          "start": 0.755,
+          "end": 1.324
+        },
+        {
+          "text": "Take",
+          "start": 2.136,
+          "end": 2.403
+        },
+        {
+          "text": "a",
+          "start": 2.438,
+          "end": 2.473
+        },
+        {
+          "text": "hundred",
+          "start": 2.566,
+          "end": 2.914
+        },
+        {
+          "text": "people",
+          "start": 2.961,
+          "end": 3.262
+        },
+        {
+          "text": "in",
+          "start": 3.297,
+          "end": 3.367
+        },
+        {
+          "text": "Britain",
+          "start": 3.425,
+          "end": 3.796
+        },
+        {
+          "text": "who",
+          "start": 3.878,
+          "end": 4.005
+        },
+        {
+          "text": "are",
+          "start": 4.052,
+          "end": 4.145
+        },
+        {
+          "text": "nearly",
+          "start": 4.203,
+          "end": 4.539
+        },
+        {
+          "text": "at",
+          "start": 4.574,
+          "end": 4.644
+        },
+        {
+          "text": "retirement.",
+          "start": 4.702,
+          "end": 5.666
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "path": "assets/voice/l7.wav",
+      "duration_s": 3.994,
+      "words": [
+        {
+          "text": "Stand",
+          "start": 0,
+          "end": 0.36
+        },
+        {
+          "text": "them",
+          "start": 0.406,
+          "end": 0.534
+        },
+        {
+          "text": "in",
+          "start": 0.58,
+          "end": 0.639
+        },
+        {
+          "text": "a",
+          "start": 0.685,
+          "end": 0.708
+        },
+        {
+          "text": "row,",
+          "start": 0.778,
+          "end": 1.312
+        },
+        {
+          "text": "from",
+          "start": 1.753,
+          "end": 1.916
+        },
+        {
+          "text": "the",
+          "start": 1.95,
+          "end": 2.02
+        },
+        {
+          "text": "smallest",
+          "start": 2.067,
+          "end": 2.473
+        },
+        {
+          "text": "pension",
+          "start": 2.519,
+          "end": 2.879
+        },
+        {
+          "text": "to",
+          "start": 2.926,
+          "end": 2.995
+        },
+        {
+          "text": "the",
+          "start": 3.065,
+          "end": 3.135
+        },
+        {
+          "text": "biggest.",
+          "start": 3.17,
+          "end": 3.994
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "path": "assets/voice/l8.wav",
+      "duration_s": 7.105,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.163
+        },
+        {
+          "text": "first",
+          "start": 0.221,
+          "end": 0.499
+        },
+        {
+          "text": "twenty-one",
+          "start": 0.534,
+          "end": 1.08
+        },
+        {
+          "text": "have",
+          "start": 1.138,
+          "end": 1.277
+        },
+        {
+          "text": "no",
+          "start": 1.335,
+          "end": 1.474
+        },
+        {
+          "text": "private",
+          "start": 1.556,
+          "end": 1.927
+        },
+        {
+          "text": "pension",
+          "start": 1.962,
+          "end": 2.334
+        },
+        {
+          "text": "at",
+          "start": 2.392,
+          "end": 2.473
+        },
+        {
+          "text": "all.",
+          "start": 2.531,
+          "end": 2.914
+        },
+        {
+          "text": "For",
+          "start": 3.727,
+          "end": 3.866
+        },
+        {
+          "text": "them,",
+          "start": 3.901,
+          "end": 4.284
+        },
+        {
+          "text": "it's",
+          "start": 4.609,
+          "end": 4.76
+        },
+        {
+          "text": "the",
+          "start": 4.807,
+          "end": 4.876
+        },
+        {
+          "text": "State",
+          "start": 4.911,
+          "end": 5.19
+        },
+        {
+          "text": "Pension",
+          "start": 5.224,
+          "end": 5.642
+        },
+        {
+          "text": "and",
+          "start": 5.886,
+          "end": 6.06
+        },
+        {
+          "text": "nothing",
+          "start": 6.13,
+          "end": 6.42
+        },
+        {
+          "text": "else.",
+          "start": 6.49,
+          "end": 7.105
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "path": "assets/voice/l9.wav",
+      "duration_s": 7.338,
+      "words": [
+        {
+          "text": "Walk",
+          "start": 0,
+          "end": 0.279
+        },
+        {
+          "text": "along",
+          "start": 0.337,
+          "end": 0.534
+        },
+        {
+          "text": "the",
+          "start": 0.58,
+          "end": 0.65
+        },
+        {
+          "text": "row",
+          "start": 0.708,
+          "end": 0.964
+        },
+        {
+          "text": "to",
+          "start": 1.045,
+          "end": 1.115
+        },
+        {
+          "text": "the",
+          "start": 1.173,
+          "end": 1.242
+        },
+        {
+          "text": "person",
+          "start": 1.3,
+          "end": 1.672
+        },
+        {
+          "text": "standing",
+          "start": 1.741,
+          "end": 2.194
+        },
+        {
+          "text": "exactly",
+          "start": 2.31,
+          "end": 2.833
+        },
+        {
+          "text": "in",
+          "start": 2.879,
+          "end": 2.926
+        },
+        {
+          "text": "the",
+          "start": 2.972,
+          "end": 3.042
+        },
+        {
+          "text": "middle.",
+          "start": 3.077,
+          "end": 3.622
+        },
+        {
+          "text": "That's",
+          "start": 4.133,
+          "end": 4.389
+        },
+        {
+          "text": "our",
+          "start": 4.435,
+          "end": 4.563
+        },
+        {
+          "text": "eighty-six",
+          "start": 4.632,
+          "end": 5.201
+        },
+        {
+          "text": "thousand,",
+          "start": 5.259,
+          "end": 5.84
+        },
+        {
+          "text": "eight",
+          "start": 6.049,
+          "end": 6.246
+        },
+        {
+          "text": "hundred",
+          "start": 6.269,
+          "end": 6.525
+        },
+        {
+          "text": "pounds.",
+          "start": 6.56,
+          "end": 7.338
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "path": "assets/voice/l10.wav",
+      "duration_s": 5.666,
+      "words": [
+        {
+          "text": "It's",
+          "start": 0,
+          "end": 0.174
+        },
+        {
+          "text": "the",
+          "start": 0.197,
+          "end": 0.267
+        },
+        {
+          "text": "middle,",
+          "start": 0.313,
+          "end": 0.778
+        },
+        {
+          "text": "not",
+          "start": 0.987,
+          "end": 1.149
+        },
+        {
+          "text": "the",
+          "start": 1.173,
+          "end": 1.254
+        },
+        {
+          "text": "average,",
+          "start": 1.312,
+          "end": 1.869
+        },
+        {
+          "text": "because",
+          "start": 2.194,
+          "end": 2.519
+        },
+        {
+          "text": "a",
+          "start": 2.554,
+          "end": 2.589
+        },
+        {
+          "text": "few",
+          "start": 2.659,
+          "end": 2.868
+        },
+        {
+          "text": "very",
+          "start": 2.984,
+          "end": 3.228
+        },
+        {
+          "text": "big",
+          "start": 3.286,
+          "end": 3.448
+        },
+        {
+          "text": "pensions",
+          "start": 3.518,
+          "end": 4.029
+        },
+        {
+          "text": "would",
+          "start": 4.087,
+          "end": 4.249
+        },
+        {
+          "text": "drag",
+          "start": 4.296,
+          "end": 4.574
+        },
+        {
+          "text": "an",
+          "start": 4.621,
+          "end": 4.69
+        },
+        {
+          "text": "average",
+          "start": 4.725,
+          "end": 5.062
+        },
+        {
+          "text": "up.",
+          "start": 5.108,
+          "end": 5.666
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "path": "assets/voice/l11.wav",
+      "duration_s": 8.684,
+      "words": [
+        {
+          "text": "One",
+          "start": 0,
+          "end": 0.197
+        },
+        {
+          "text": "thing",
+          "start": 0.232,
+          "end": 0.395
+        },
+        {
+          "text": "to",
+          "start": 0.453,
+          "end": 0.511
+        },
+        {
+          "text": "know.",
+          "start": 0.569,
+          "end": 1.08
+        },
+        {
+          "text": "That",
+          "start": 1.776,
+          "end": 1.985
+        },
+        {
+          "text": "figure",
+          "start": 2.055,
+          "end": 2.38
+        },
+        {
+          "text": "counts",
+          "start": 2.45,
+          "end": 2.74
+        },
+        {
+          "text": "every",
+          "start": 2.821,
+          "end": 3.1
+        },
+        {
+          "text": "kind",
+          "start": 3.158,
+          "end": 3.379
+        },
+        {
+          "text": "of",
+          "start": 3.437,
+          "end": 3.483
+        },
+        {
+          "text": "pension,",
+          "start": 3.529,
+          "end": 4.191
+        },
+        {
+          "text": "including",
+          "start": 4.574,
+          "end": 5.085
+        },
+        {
+          "text": "final",
+          "start": 5.236,
+          "end": 5.619
+        },
+        {
+          "text": "salary",
+          "start": 5.7,
+          "end": 6.107
+        },
+        {
+          "text": "schemes,",
+          "start": 6.165,
+          "end": 6.571
+        },
+        {
+          "text": "valued",
+          "start": 6.664,
+          "end": 7.152
+        },
+        {
+          "text": "as",
+          "start": 7.21,
+          "end": 7.303
+        },
+        {
+          "text": "if",
+          "start": 7.372,
+          "end": 7.454
+        },
+        {
+          "text": "they",
+          "start": 7.5,
+          "end": 7.616
+        },
+        {
+          "text": "were",
+          "start": 7.663,
+          "end": 7.814
+        },
+        {
+          "text": "a",
+          "start": 7.86,
+          "end": 7.883
+        },
+        {
+          "text": "pot.",
+          "start": 7.953,
+          "end": 8.684
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "path": "assets/voice/l12.wav",
+      "duration_s": 6.037,
+      "words": [
+        {
+          "text": "Now,",
+          "start": 0,
+          "end": 0.232
+        },
+        {
+          "text": "what",
+          "start": 0.255,
+          "end": 0.43
+        },
+        {
+          "text": "does",
+          "start": 0.488,
+          "end": 0.673
+        },
+        {
+          "text": "a",
+          "start": 0.708,
+          "end": 0.731
+        },
+        {
+          "text": "pot",
+          "start": 0.789,
+          "end": 1.033
+        },
+        {
+          "text": "actually",
+          "start": 1.091,
+          "end": 1.521
+        },
+        {
+          "text": "buy?",
+          "start": 1.579,
+          "end": 2.113
+        },
+        {
+          "text": "Have",
+          "start": 2.496,
+          "end": 2.682
+        },
+        {
+          "text": "a",
+          "start": 2.705,
+          "end": 2.728
+        },
+        {
+          "text": "guess,",
+          "start": 2.786,
+          "end": 3.32
+        },
+        {
+          "text": "and",
+          "start": 3.564,
+          "end": 3.704
+        },
+        {
+          "text": "put",
+          "start": 3.762,
+          "end": 3.924
+        },
+        {
+          "text": "it",
+          "start": 3.982,
+          "end": 4.063
+        },
+        {
+          "text": "in",
+          "start": 4.122,
+          "end": 4.203
+        },
+        {
+          "text": "the",
+          "start": 4.238,
+          "end": 4.307
+        },
+        {
+          "text": "comments",
+          "start": 4.354,
+          "end": 4.737
+        },
+        {
+          "text": "before",
+          "start": 4.795,
+          "end": 5.097
+        },
+        {
+          "text": "I",
+          "start": 5.143,
+          "end": 5.178
+        },
+        {
+          "text": "show",
+          "start": 5.259,
+          "end": 5.457
+        },
+        {
+          "text": "you.",
+          "start": 5.538,
+          "end": 6.037
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "path": "assets/voice/l13.wav",
+      "duration_s": 10.124,
+      "words": [
+        {
+          "text": "In",
+          "start": 0,
+          "end": 0.151
+        },
+        {
+          "text": "November,",
+          "start": 0.209,
+          "end": 1.045
+        },
+        {
+          "text": "a",
+          "start": 1.254,
+          "end": 1.347
+        },
+        {
+          "text": "hundred",
+          "start": 1.44,
+          "end": 1.776
+        },
+        {
+          "text": "thousand",
+          "start": 1.823,
+          "end": 2.218
+        },
+        {
+          "text": "pounds",
+          "start": 2.276,
+          "end": 2.601
+        },
+        {
+          "text": "at",
+          "start": 2.647,
+          "end": 2.74
+        },
+        {
+          "text": "sixty-five",
+          "start": 2.798,
+          "end": 3.692
+        },
+        {
+          "text": "bought",
+          "start": 4.296,
+          "end": 4.598
+        },
+        {
+          "text": "a",
+          "start": 4.644,
+          "end": 4.667
+        },
+        {
+          "text": "guaranteed",
+          "start": 4.748,
+          "end": 5.399
+        },
+        {
+          "text": "income",
+          "start": 5.515,
+          "end": 5.968
+        },
+        {
+          "text": "of",
+          "start": 6.014,
+          "end": 6.084
+        },
+        {
+          "text": "about",
+          "start": 6.153,
+          "end": 6.467
+        },
+        {
+          "text": "seven",
+          "start": 6.594,
+          "end": 6.989
+        },
+        {
+          "text": "and",
+          "start": 7.082,
+          "end": 7.245
+        },
+        {
+          "text": "a",
+          "start": 7.291,
+          "end": 7.326
+        },
+        {
+          "text": "half",
+          "start": 7.396,
+          "end": 7.581
+        },
+        {
+          "text": "thousand",
+          "start": 7.628,
+          "end": 7.964
+        },
+        {
+          "text": "pounds",
+          "start": 8.022,
+          "end": 8.313
+        },
+        {
+          "text": "a",
+          "start": 8.359,
+          "end": 8.382
+        },
+        {
+          "text": "year,",
+          "start": 8.464,
+          "end": 8.998
+        },
+        {
+          "text": "for",
+          "start": 9.207,
+          "end": 9.346
+        },
+        {
+          "text": "life.",
+          "start": 9.416,
+          "end": 10.124
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "path": "assets/voice/l14.wav",
+      "duration_s": 7.616,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.186
+        },
+        {
+          "text": "the",
+          "start": 0.232,
+          "end": 0.302
+        },
+        {
+          "text": "middle",
+          "start": 0.337,
+          "end": 0.592
+        },
+        {
+          "text": "pension",
+          "start": 0.639,
+          "end": 1.068
+        },
+        {
+          "text": "buys",
+          "start": 1.242,
+          "end": 1.602
+        },
+        {
+          "text": "roughly",
+          "start": 1.672,
+          "end": 2.032
+        },
+        {
+          "text": "six",
+          "start": 2.148,
+          "end": 2.38
+        },
+        {
+          "text": "and",
+          "start": 2.45,
+          "end": 2.543
+        },
+        {
+          "text": "a",
+          "start": 2.589,
+          "end": 2.612
+        },
+        {
+          "text": "half",
+          "start": 2.705,
+          "end": 2.902
+        },
+        {
+          "text": "thousand",
+          "start": 2.961,
+          "end": 3.344
+        },
+        {
+          "text": "pounds",
+          "start": 3.402,
+          "end": 3.704
+        },
+        {
+          "text": "a",
+          "start": 3.738,
+          "end": 3.773
+        },
+        {
+          "text": "year.",
+          "start": 3.843,
+          "end": 4.342
+        },
+        {
+          "text": "That's",
+          "start": 4.946,
+          "end": 5.213
+        },
+        {
+          "text": "the",
+          "start": 5.259,
+          "end": 5.341
+        },
+        {
+          "text": "hundred",
+          "start": 5.41,
+          "end": 5.735
+        },
+        {
+          "text": "and",
+          "start": 5.782,
+          "end": 5.863
+        },
+        {
+          "text": "twenty-five",
+          "start": 5.909,
+          "end": 6.536
+        },
+        {
+          "text": "pounds",
+          "start": 6.583,
+          "end": 6.885
+        },
+        {
+          "text": "a",
+          "start": 6.931,
+          "end": 6.954
+        },
+        {
+          "text": "week.",
+          "start": 7.024,
+          "end": 7.616
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "path": "assets/voice/l15.wav",
+      "duration_s": 3.947,
+      "words": [
+        {
+          "text": "Underneath",
+          "start": 0,
+          "end": 0.557
+        },
+        {
+          "text": "it",
+          "start": 0.639,
+          "end": 0.766
+        },
+        {
+          "text": "sits",
+          "start": 0.859,
+          "end": 1.115
+        },
+        {
+          "text": "the",
+          "start": 1.149,
+          "end": 1.219
+        },
+        {
+          "text": "floor:",
+          "start": 1.265,
+          "end": 1.834
+        },
+        {
+          "text": "the",
+          "start": 2.276,
+          "end": 2.38
+        },
+        {
+          "text": "full",
+          "start": 2.45,
+          "end": 2.74
+        },
+        {
+          "text": "State",
+          "start": 2.833,
+          "end": 3.123
+        },
+        {
+          "text": "Pension.",
+          "start": 3.158,
+          "end": 3.947
+        }
+      ]
+    },
+    {
+      "id": "l15b",
+      "path": "assets/voice/l15b.wav",
+      "duration_s": 6.269,
+      "words": [
+        {
+          "text": "Two",
+          "start": 0,
+          "end": 0.244
+        },
+        {
+          "text": "hundred",
+          "start": 0.337,
+          "end": 0.673
+        },
+        {
+          "text": "and",
+          "start": 0.731,
+          "end": 0.859
+        },
+        {
+          "text": "forty-one",
+          "start": 0.952,
+          "end": 1.474
+        },
+        {
+          "text": "pounds",
+          "start": 1.521,
+          "end": 1.834
+        },
+        {
+          "text": "thirty",
+          "start": 1.892,
+          "end": 2.276
+        },
+        {
+          "text": "a",
+          "start": 2.322,
+          "end": 2.357
+        },
+        {
+          "text": "week,",
+          "start": 2.415,
+          "end": 2.856
+        },
+        {
+          "text": "or",
+          "start": 3.46,
+          "end": 3.587
+        },
+        {
+          "text": "about",
+          "start": 3.646,
+          "end": 3.889
+        },
+        {
+          "text": "twelve",
+          "start": 3.936,
+          "end": 4.319
+        },
+        {
+          "text": "and",
+          "start": 4.354,
+          "end": 4.435
+        },
+        {
+          "text": "a",
+          "start": 4.481,
+          "end": 4.505
+        },
+        {
+          "text": "half",
+          "start": 4.563,
+          "end": 4.748
+        },
+        {
+          "text": "thousand",
+          "start": 4.807,
+          "end": 5.155
+        },
+        {
+          "text": "pounds",
+          "start": 5.213,
+          "end": 5.492
+        },
+        {
+          "text": "a",
+          "start": 5.538,
+          "end": 5.561
+        },
+        {
+          "text": "year.",
+          "start": 5.631,
+          "end": 6.269
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "path": "assets/voice/l16.wav",
+      "duration_s": 9.845,
+      "words": [
+        {
+          "text": "And",
+          "start": 0,
+          "end": 0.163
+        },
+        {
+          "text": "here's",
+          "start": 0.244,
+          "end": 0.569
+        },
+        {
+          "text": "the",
+          "start": 0.627,
+          "end": 0.697
+        },
+        {
+          "text": "ladder",
+          "start": 0.755,
+          "end": 1.01
+        },
+        {
+          "text": "to",
+          "start": 1.068,
+          "end": 1.138
+        },
+        {
+          "text": "measure",
+          "start": 1.219,
+          "end": 1.498
+        },
+        {
+          "text": "against.",
+          "start": 1.544,
+          "end": 2.171
+        },
+        {
+          "text": "The",
+          "start": 3.123,
+          "end": 3.251
+        },
+        {
+          "text": "Retirement",
+          "start": 3.32,
+          "end": 3.924
+        },
+        {
+          "text": "Living",
+          "start": 3.994,
+          "end": 4.284
+        },
+        {
+          "text": "Standards",
+          "start": 4.342,
+          "end": 4.83
+        },
+        {
+          "text": "price",
+          "start": 4.899,
+          "end": 5.306
+        },
+        {
+          "text": "three",
+          "start": 5.352,
+          "end": 5.619
+        },
+        {
+          "text": "lifestyles",
+          "start": 5.7,
+          "end": 6.327
+        },
+        {
+          "text": "for",
+          "start": 6.385,
+          "end": 6.502
+        },
+        {
+          "text": "one",
+          "start": 6.583,
+          "end": 6.792
+        },
+        {
+          "text": "person,",
+          "start": 6.838,
+          "end": 7.558
+        },
+        {
+          "text": "not",
+          "start": 7.883,
+          "end": 8.057
+        },
+        {
+          "text": "counting",
+          "start": 8.115,
+          "end": 8.475
+        },
+        {
+          "text": "rent",
+          "start": 8.557,
+          "end": 8.8
+        },
+        {
+          "text": "or",
+          "start": 8.847,
+          "end": 8.94
+        },
+        {
+          "text": "a",
+          "start": 8.986,
+          "end": 9.009
+        },
+        {
+          "text": "mortgage.",
+          "start": 9.056,
+          "end": 9.845
+        }
+      ]
+    },
+    {
+      "id": "l17",
+      "path": "assets/voice/l17.wav",
+      "duration_s": 11.192,
+      "words": [
+        {
+          "text": "Minimum:",
+          "start": 0,
+          "end": 0.569
+        },
+        {
+          "text": "thirteen",
+          "start": 0.778,
+          "end": 1.231
+        },
+        {
+          "text": "thousand",
+          "start": 1.3,
+          "end": 1.695
+        },
+        {
+          "text": "nine",
+          "start": 1.776,
+          "end": 1.997
+        },
+        {
+          "text": "hundred",
+          "start": 2.032,
+          "end": 2.299
+        },
+        {
+          "text": "pounds",
+          "start": 2.345,
+          "end": 2.635
+        },
+        {
+          "text": "a",
+          "start": 2.67,
+          "end": 2.705
+        },
+        {
+          "text": "year.",
+          "start": 2.775,
+          "end": 3.274
+        },
+        {
+          "text": "Moderate:",
+          "start": 3.599,
+          "end": 4.238
+        },
+        {
+          "text": "thirty-two",
+          "start": 4.841,
+          "end": 5.48
+        },
+        {
+          "text": "thousand",
+          "start": 5.596,
+          "end": 5.991
+        },
+        {
+          "text": "seven",
+          "start": 6.072,
+          "end": 6.351
+        },
+        {
+          "text": "hundred.",
+          "start": 6.42,
+          "end": 6.978
+        },
+        {
+          "text": "Comfortable:",
+          "start": 7.581,
+          "end": 8.394
+        },
+        {
+          "text": "forty-five",
+          "start": 8.998,
+          "end": 9.648
+        },
+        {
+          "text": "thousand",
+          "start": 9.694,
+          "end": 10.066
+        },
+        {
+          "text": "four",
+          "start": 10.182,
+          "end": 10.403
+        },
+        {
+          "text": "hundred.",
+          "start": 10.461,
+          "end": 11.192
+        }
+      ]
+    },
+    {
+      "id": "l18",
+      "path": "assets/voice/l18.wav",
+      "duration_s": 5.898,
+      "words": [
+        {
+          "text": "Notice",
+          "start": 0,
+          "end": 0.488
+        },
+        {
+          "text": "that",
+          "start": 0.522,
+          "end": 0.65
+        },
+        {
+          "text": "the",
+          "start": 0.685,
+          "end": 0.755
+        },
+        {
+          "text": "full",
+          "start": 0.836,
+          "end": 1.126
+        },
+        {
+          "text": "State",
+          "start": 1.242,
+          "end": 1.567
+        },
+        {
+          "text": "Pension,",
+          "start": 1.614,
+          "end": 2.218
+        },
+        {
+          "text": "on",
+          "start": 2.426,
+          "end": 2.589
+        },
+        {
+          "text": "its",
+          "start": 2.647,
+          "end": 2.786
+        },
+        {
+          "text": "own,",
+          "start": 2.856,
+          "end": 3.251
+        },
+        {
+          "text": "stops",
+          "start": 3.762,
+          "end": 4.133
+        },
+        {
+          "text": "just",
+          "start": 4.203,
+          "end": 4.412
+        },
+        {
+          "text": "short",
+          "start": 4.458,
+          "end": 4.725
+        },
+        {
+          "text": "of",
+          "start": 4.76,
+          "end": 4.807
+        },
+        {
+          "text": "the",
+          "start": 4.83,
+          "end": 4.899
+        },
+        {
+          "text": "bottom",
+          "start": 4.934,
+          "end": 5.224
+        },
+        {
+          "text": "rung.",
+          "start": 5.294,
+          "end": 5.898
+        }
+      ]
+    },
+    {
+      "id": "l19",
+      "path": "assets/voice/l19.wav",
+      "duration_s": 7.384,
+      "words": [
+        {
+          "text": "But",
+          "start": 0,
+          "end": 0.186
+        },
+        {
+          "text": "here's",
+          "start": 0.255,
+          "end": 0.522
+        },
+        {
+          "text": "what",
+          "start": 0.569,
+          "end": 0.72
+        },
+        {
+          "text": "the",
+          "start": 0.755,
+          "end": 0.824
+        },
+        {
+          "text": "middle",
+          "start": 0.871,
+          "end": 1.161
+        },
+        {
+          "text": "number",
+          "start": 1.207,
+          "end": 1.498
+        },
+        {
+          "text": "hides.",
+          "start": 1.567,
+          "end": 2.218
+        },
+        {
+          "text": "Split",
+          "start": 2.914,
+          "end": 3.262
+        },
+        {
+          "text": "that",
+          "start": 3.309,
+          "end": 3.46
+        },
+        {
+          "text": "row",
+          "start": 3.529,
+          "end": 3.773
+        },
+        {
+          "text": "into",
+          "start": 3.843,
+          "end": 4.04
+        },
+        {
+          "text": "men",
+          "start": 4.156,
+          "end": 4.342
+        },
+        {
+          "text": "and",
+          "start": 4.389,
+          "end": 4.47
+        },
+        {
+          "text": "women,",
+          "start": 4.54,
+          "end": 5.178
+        },
+        {
+          "text": "and",
+          "start": 5.619,
+          "end": 5.805
+        },
+        {
+          "text": "find",
+          "start": 5.898,
+          "end": 6.2
+        },
+        {
+          "text": "the",
+          "start": 6.246,
+          "end": 6.316
+        },
+        {
+          "text": "middle",
+          "start": 6.362,
+          "end": 6.606
+        },
+        {
+          "text": "of",
+          "start": 6.629,
+          "end": 6.687
+        },
+        {
+          "text": "each.",
+          "start": 6.745,
+          "end": 7.384
+        }
+      ]
+    },
+    {
+      "id": "l20",
+      "path": "assets/voice/l20.wav",
+      "duration_s": 3.297,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.151
+        },
+        {
+          "text": "middle",
+          "start": 0.186,
+          "end": 0.418
+        },
+        {
+          "text": "man",
+          "start": 0.453,
+          "end": 0.708
+        },
+        {
+          "text": "has",
+          "start": 0.801,
+          "end": 0.94
+        },
+        {
+          "text": "a",
+          "start": 0.987,
+          "end": 1.01
+        },
+        {
+          "text": "hundred",
+          "start": 1.091,
+          "end": 1.335
+        },
+        {
+          "text": "and",
+          "start": 1.358,
+          "end": 1.428
+        },
+        {
+          "text": "twenty-five",
+          "start": 1.463,
+          "end": 2.043
+        },
+        {
+          "text": "thousand",
+          "start": 2.09,
+          "end": 2.473
+        },
+        {
+          "text": "pounds.",
+          "start": 2.543,
+          "end": 3.297
+        }
+      ]
+    },
+    {
+      "id": "l21",
+      "path": "assets/voice/l21.wav",
+      "duration_s": 4.365,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.163
+        },
+        {
+          "text": "middle",
+          "start": 0.209,
+          "end": 0.406
+        },
+        {
+          "text": "woman",
+          "start": 0.441,
+          "end": 0.72
+        },
+        {
+          "text": "has",
+          "start": 0.813,
+          "end": 0.987
+        },
+        {
+          "text": "fifty-seven",
+          "start": 1.068,
+          "end": 1.718
+        },
+        {
+          "text": "thousand",
+          "start": 1.788,
+          "end": 2.183
+        },
+        {
+          "text": "five",
+          "start": 2.252,
+          "end": 2.519
+        },
+        {
+          "text": "hundred.",
+          "start": 2.566,
+          "end": 3.019
+        },
+        {
+          "text": "Less",
+          "start": 3.262,
+          "end": 3.448
+        },
+        {
+          "text": "than",
+          "start": 3.483,
+          "end": 3.611
+        },
+        {
+          "text": "half.",
+          "start": 3.692,
+          "end": 4.365
+        }
+      ]
+    },
+    {
+      "id": "l22",
+      "path": "assets/voice/l22.wav",
+      "duration_s": 4.087,
+      "words": [
+        {
+          "text": "Same",
+          "start": 0,
+          "end": 0.302
+        },
+        {
+          "text": "country.",
+          "start": 0.348,
+          "end": 0.859
+        },
+        {
+          "text": "Same",
+          "start": 1.138,
+          "end": 1.416
+        },
+        {
+          "text": "age.",
+          "start": 1.463,
+          "end": 1.95
+        },
+        {
+          "text": "Less",
+          "start": 2.461,
+          "end": 2.659
+        },
+        {
+          "text": "than",
+          "start": 2.694,
+          "end": 2.821
+        },
+        {
+          "text": "half",
+          "start": 2.914,
+          "end": 3.17
+        },
+        {
+          "text": "the",
+          "start": 3.216,
+          "end": 3.286
+        },
+        {
+          "text": "pension.",
+          "start": 3.332,
+          "end": 4.087
+        }
+      ]
+    },
+    {
+      "id": "l23",
+      "path": "assets/voice/l23.wav",
+      "duration_s": 3.994,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.186
+        },
+        {
+          "text": "picture",
+          "start": 0.244,
+          "end": 0.592
+        },
+        {
+          "text": "two",
+          "start": 0.627,
+          "end": 0.813
+        },
+        {
+          "text": "neighbours",
+          "start": 0.906,
+          "end": 1.265
+        },
+        {
+          "text": "on",
+          "start": 1.312,
+          "end": 1.393
+        },
+        {
+          "text": "the",
+          "start": 1.428,
+          "end": 1.498
+        },
+        {
+          "text": "same",
+          "start": 1.556,
+          "end": 1.788
+        },
+        {
+          "text": "street,",
+          "start": 1.823,
+          "end": 2.264
+        },
+        {
+          "text": "both",
+          "start": 2.438,
+          "end": 2.728
+        },
+        {
+          "text": "about",
+          "start": 2.786,
+          "end": 3.053
+        },
+        {
+          "text": "to",
+          "start": 3.088,
+          "end": 3.135
+        },
+        {
+          "text": "retire.",
+          "start": 3.204,
+          "end": 3.994
+        }
+      ]
+    },
+    {
+      "id": "l24",
+      "path": "assets/voice/l24.wav",
+      "duration_s": 6.084,
+      "words": [
+        {
+          "text": "First,",
+          "start": 0,
+          "end": 0.592
+        },
+        {
+          "text": "him.",
+          "start": 0.836,
+          "end": 1.37
+        },
+        {
+          "text": "His",
+          "start": 2.067,
+          "end": 2.229
+        },
+        {
+          "text": "pot",
+          "start": 2.299,
+          "end": 2.519
+        },
+        {
+          "text": "buys",
+          "start": 2.589,
+          "end": 2.798
+        },
+        {
+          "text": "about",
+          "start": 2.844,
+          "end": 3.1
+        },
+        {
+          "text": "nine",
+          "start": 3.17,
+          "end": 3.402
+        },
+        {
+          "text": "thousand",
+          "start": 3.437,
+          "end": 3.889
+        },
+        {
+          "text": "three",
+          "start": 3.959,
+          "end": 4.214
+        },
+        {
+          "text": "hundred",
+          "start": 4.249,
+          "end": 4.516
+        },
+        {
+          "text": "and",
+          "start": 4.54,
+          "end": 4.609
+        },
+        {
+          "text": "fifty",
+          "start": 4.667,
+          "end": 4.957
+        },
+        {
+          "text": "pounds",
+          "start": 5.027,
+          "end": 5.329
+        },
+        {
+          "text": "a",
+          "start": 5.364,
+          "end": 5.399
+        },
+        {
+          "text": "year.",
+          "start": 5.457,
+          "end": 6.084
+        }
+      ]
+    },
+    {
+      "id": "l25",
+      "path": "assets/voice/l25.wav",
+      "duration_s": 6.502,
+      "words": [
+        {
+          "text": "Add",
+          "start": 0,
+          "end": 0.279
+        },
+        {
+          "text": "a",
+          "start": 0.348,
+          "end": 0.395
+        },
+        {
+          "text": "full",
+          "start": 0.464,
+          "end": 0.662
+        },
+        {
+          "text": "State",
+          "start": 0.72,
+          "end": 0.964
+        },
+        {
+          "text": "Pension,",
+          "start": 1.01,
+          "end": 1.533
+        },
+        {
+          "text": "and",
+          "start": 1.741,
+          "end": 2.043
+        },
+        {
+          "text": "he's",
+          "start": 2.125,
+          "end": 2.287
+        },
+        {
+          "text": "on",
+          "start": 2.345,
+          "end": 2.45
+        },
+        {
+          "text": "about",
+          "start": 2.531,
+          "end": 2.763
+        },
+        {
+          "text": "twenty-one",
+          "start": 2.798,
+          "end": 3.367
+        },
+        {
+          "text": "thousand",
+          "start": 3.413,
+          "end": 3.843
+        },
+        {
+          "text": "nine",
+          "start": 3.936,
+          "end": 4.156
+        },
+        {
+          "text": "hundred",
+          "start": 4.203,
+          "end": 4.458
+        },
+        {
+          "text": "pounds",
+          "start": 4.505,
+          "end": 4.783
+        },
+        {
+          "text": "a",
+          "start": 4.818,
+          "end": 4.841
+        },
+        {
+          "text": "year,",
+          "start": 4.923,
+          "end": 5.352
+        },
+        {
+          "text": "before",
+          "start": 5.422,
+          "end": 5.759
+        },
+        {
+          "text": "tax.",
+          "start": 5.805,
+          "end": 6.502
+        }
+      ]
+    },
+    {
+      "id": "l26",
+      "path": "assets/voice/l26.wav",
+      "duration_s": 6.409,
+      "words": [
+        {
+          "text": "That",
+          "start": 0,
+          "end": 0.267
+        },
+        {
+          "text": "clears",
+          "start": 0.325,
+          "end": 0.673
+        },
+        {
+          "text": "the",
+          "start": 0.72,
+          "end": 0.789
+        },
+        {
+          "text": "minimum",
+          "start": 0.836,
+          "end": 1.242
+        },
+        {
+          "text": "comfortably.",
+          "start": 1.335,
+          "end": 2.067
+        },
+        {
+          "text": "But",
+          "start": 2.67,
+          "end": 2.844
+        },
+        {
+          "text": "moderate",
+          "start": 2.937,
+          "end": 3.413
+        },
+        {
+          "text": "is",
+          "start": 3.46,
+          "end": 3.553
+        },
+        {
+          "text": "still",
+          "start": 3.599,
+          "end": 3.878
+        },
+        {
+          "text": "nearly",
+          "start": 3.947,
+          "end": 4.191
+        },
+        {
+          "text": "eleven",
+          "start": 4.249,
+          "end": 4.563
+        },
+        {
+          "text": "thousand",
+          "start": 4.632,
+          "end": 4.992
+        },
+        {
+          "text": "pounds",
+          "start": 5.05,
+          "end": 5.317
+        },
+        {
+          "text": "a",
+          "start": 5.364,
+          "end": 5.387
+        },
+        {
+          "text": "year",
+          "start": 5.457,
+          "end": 5.642
+        },
+        {
+          "text": "away.",
+          "start": 5.7,
+          "end": 6.409
+        }
+      ]
+    },
+    {
+      "id": "l27",
+      "path": "assets/voice/l27.wav",
+      "duration_s": 4.969,
+      "words": [
+        {
+          "text": "Now",
+          "start": 0,
+          "end": 0.313
+        },
+        {
+          "text": "her.",
+          "start": 0.395,
+          "end": 0.731
+        },
+        {
+          "text": "Her",
+          "start": 1.544,
+          "end": 1.683
+        },
+        {
+          "text": "pot",
+          "start": 1.741,
+          "end": 1.939
+        },
+        {
+          "text": "buys",
+          "start": 2.009,
+          "end": 2.229
+        },
+        {
+          "text": "about",
+          "start": 2.276,
+          "end": 2.508
+        },
+        {
+          "text": "four",
+          "start": 2.577,
+          "end": 2.81
+        },
+        {
+          "text": "thousand",
+          "start": 2.868,
+          "end": 3.297
+        },
+        {
+          "text": "three",
+          "start": 3.355,
+          "end": 3.564
+        },
+        {
+          "text": "hundred",
+          "start": 3.611,
+          "end": 3.889
+        },
+        {
+          "text": "pounds",
+          "start": 3.936,
+          "end": 4.214
+        },
+        {
+          "text": "a",
+          "start": 4.261,
+          "end": 4.284
+        },
+        {
+          "text": "year.",
+          "start": 4.354,
+          "end": 4.969
+        }
+      ]
+    },
+    {
+      "id": "l28",
+      "path": "assets/voice/l28.wav",
+      "duration_s": 5.248,
+      "words": [
+        {
+          "text": "With",
+          "start": 0,
+          "end": 0.197
+        },
+        {
+          "text": "a",
+          "start": 0.244,
+          "end": 0.267
+        },
+        {
+          "text": "full",
+          "start": 0.313,
+          "end": 0.522
+        },
+        {
+          "text": "State",
+          "start": 0.569,
+          "end": 0.848
+        },
+        {
+          "text": "Pension,",
+          "start": 0.894,
+          "end": 1.567
+        },
+        {
+          "text": "that's",
+          "start": 1.776,
+          "end": 1.997
+        },
+        {
+          "text": "about",
+          "start": 2.032,
+          "end": 2.252
+        },
+        {
+          "text": "sixteen",
+          "start": 2.322,
+          "end": 2.775
+        },
+        {
+          "text": "thousand",
+          "start": 2.844,
+          "end": 3.286
+        },
+        {
+          "text": "eight",
+          "start": 3.402,
+          "end": 3.646
+        },
+        {
+          "text": "hundred",
+          "start": 3.704,
+          "end": 3.982
+        },
+        {
+          "text": "and",
+          "start": 4.017,
+          "end": 4.087
+        },
+        {
+          "text": "fifty",
+          "start": 4.145,
+          "end": 4.423
+        },
+        {
+          "text": "pounds.",
+          "start": 4.481,
+          "end": 5.248
+        }
+      ]
+    },
+    {
+      "id": "l29",
+      "path": "assets/voice/l29.wav",
+      "duration_s": 7.245,
+      "words": [
+        {
+          "text": "She",
+          "start": 0,
+          "end": 0.197
+        },
+        {
+          "text": "clears",
+          "start": 0.244,
+          "end": 0.546
+        },
+        {
+          "text": "the",
+          "start": 0.58,
+          "end": 0.65
+        },
+        {
+          "text": "minimum",
+          "start": 0.697,
+          "end": 1.091
+        },
+        {
+          "text": "too.",
+          "start": 1.184,
+          "end": 1.765
+        },
+        {
+          "text": "But",
+          "start": 2.577,
+          "end": 2.775
+        },
+        {
+          "text": "for",
+          "start": 2.833,
+          "end": 2.972
+        },
+        {
+          "text": "her,",
+          "start": 3.042,
+          "end": 3.599
+        },
+        {
+          "text": "the",
+          "start": 3.808,
+          "end": 3.913
+        },
+        {
+          "text": "State",
+          "start": 3.959,
+          "end": 4.214
+        },
+        {
+          "text": "Pension",
+          "start": 4.249,
+          "end": 4.644
+        },
+        {
+          "text": "is",
+          "start": 4.714,
+          "end": 4.841
+        },
+        {
+          "text": "three",
+          "start": 4.888,
+          "end": 5.132
+        },
+        {
+          "text": "quarters",
+          "start": 5.178,
+          "end": 5.584
+        },
+        {
+          "text": "of",
+          "start": 5.654,
+          "end": 5.735
+        },
+        {
+          "text": "everything",
+          "start": 5.828,
+          "end": 6.316
+        },
+        {
+          "text": "she",
+          "start": 6.374,
+          "end": 6.502
+        },
+        {
+          "text": "has.",
+          "start": 6.583,
+          "end": 7.245
+        }
+      ]
+    },
+    {
+      "id": "l30",
+      "path": "assets/voice/l30.wav",
+      "duration_s": 8.916,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.325
+        },
+        {
+          "text": "is",
+          "start": 0.65,
+          "end": 0.848
+        },
+        {
+          "text": "the",
+          "start": 0.894,
+          "end": 0.964
+        },
+        {
+          "text": "middle",
+          "start": 1.045,
+          "end": 1.347
+        },
+        {
+          "text": "of",
+          "start": 1.416,
+          "end": 1.486
+        },
+        {
+          "text": "Britain",
+          "start": 1.533,
+          "end": 1.939
+        },
+        {
+          "text": "heading",
+          "start": 2.113,
+          "end": 2.473
+        },
+        {
+          "text": "for",
+          "start": 2.554,
+          "end": 2.67
+        },
+        {
+          "text": "a",
+          "start": 2.717,
+          "end": 2.74
+        },
+        {
+          "text": "bare-minimum",
+          "start": 2.81,
+          "end": 3.564
+        },
+        {
+          "text": "retirement?",
+          "start": 3.657,
+          "end": 4.447
+        },
+        {
+          "text": "Not",
+          "start": 5.561,
+          "end": 5.747
+        },
+        {
+          "text": "quite.",
+          "start": 5.805,
+          "end": 6.351
+        },
+        {
+          "text": "And",
+          "start": 7.047,
+          "end": 7.198
+        },
+        {
+          "text": "this",
+          "start": 7.245,
+          "end": 7.372
+        },
+        {
+          "text": "is",
+          "start": 7.43,
+          "end": 7.5
+        },
+        {
+          "text": "the",
+          "start": 7.546,
+          "end": 7.616
+        },
+        {
+          "text": "part",
+          "start": 7.663,
+          "end": 7.918
+        },
+        {
+          "text": "that",
+          "start": 7.953,
+          "end": 8.081
+        },
+        {
+          "text": "matters.",
+          "start": 8.127,
+          "end": 8.916
+        }
+      ]
+    },
+    {
+      "id": "l31",
+      "path": "assets/voice/l31.wav",
+      "duration_s": 4.458,
+      "words": [
+        {
+          "text": "Most",
+          "start": 0,
+          "end": 0.244
+        },
+        {
+          "text": "people",
+          "start": 0.279,
+          "end": 0.511
+        },
+        {
+          "text": "don't",
+          "start": 0.546,
+          "end": 0.72
+        },
+        {
+          "text": "retire",
+          "start": 0.755,
+          "end": 1.138
+        },
+        {
+          "text": "alone.",
+          "start": 1.173,
+          "end": 1.741
+        },
+        {
+          "text": "Put",
+          "start": 2.345,
+          "end": 2.531
+        },
+        {
+          "text": "our",
+          "start": 2.577,
+          "end": 2.682
+        },
+        {
+          "text": "two",
+          "start": 2.717,
+          "end": 2.868
+        },
+        {
+          "text": "neighbours",
+          "start": 2.949,
+          "end": 3.297
+        },
+        {
+          "text": "in",
+          "start": 3.344,
+          "end": 3.413
+        },
+        {
+          "text": "one",
+          "start": 3.495,
+          "end": 3.669
+        },
+        {
+          "text": "house.",
+          "start": 3.727,
+          "end": 4.458
+        }
+      ]
+    },
+    {
+      "id": "l32",
+      "path": "assets/voice/l32.wav",
+      "duration_s": 5.062,
+      "words": [
+        {
+          "text": "Together",
+          "start": 0,
+          "end": 0.511
+        },
+        {
+          "text": "they",
+          "start": 0.836,
+          "end": 1.022
+        },
+        {
+          "text": "have",
+          "start": 1.103,
+          "end": 1.265
+        },
+        {
+          "text": "about",
+          "start": 1.3,
+          "end": 1.544
+        },
+        {
+          "text": "thirty-eight",
+          "start": 1.614,
+          "end": 2.206
+        },
+        {
+          "text": "thousand",
+          "start": 2.252,
+          "end": 2.694
+        },
+        {
+          "text": "seven",
+          "start": 2.81,
+          "end": 3.1
+        },
+        {
+          "text": "hundred",
+          "start": 3.181,
+          "end": 3.46
+        },
+        {
+          "text": "and",
+          "start": 3.495,
+          "end": 3.564
+        },
+        {
+          "text": "fifty",
+          "start": 3.622,
+          "end": 3.947
+        },
+        {
+          "text": "pounds",
+          "start": 4.005,
+          "end": 4.319
+        },
+        {
+          "text": "a",
+          "start": 4.354,
+          "end": 4.389
+        },
+        {
+          "text": "year.",
+          "start": 4.447,
+          "end": 5.062
+        }
+      ]
+    },
+    {
+      "id": "l33",
+      "path": "assets/voice/l33.wav",
+      "duration_s": 8.034,
+      "words": [
+        {
+          "text": "For",
+          "start": 0,
+          "end": 0.186
+        },
+        {
+          "text": "a",
+          "start": 0.232,
+          "end": 0.255
+        },
+        {
+          "text": "couple,",
+          "start": 0.313,
+          "end": 0.882
+        },
+        {
+          "text": "the",
+          "start": 1.091,
+          "end": 1.196
+        },
+        {
+          "text": "minimum",
+          "start": 1.254,
+          "end": 1.718
+        },
+        {
+          "text": "is",
+          "start": 1.892,
+          "end": 2.218
+        },
+        {
+          "text": "twenty-two",
+          "start": 2.368,
+          "end": 2.926
+        },
+        {
+          "text": "thousand",
+          "start": 3.007,
+          "end": 3.402
+        },
+        {
+          "text": "five",
+          "start": 3.471,
+          "end": 3.68
+        },
+        {
+          "text": "hundred",
+          "start": 3.704,
+          "end": 3.947
+        },
+        {
+          "text": "pounds,",
+          "start": 3.994,
+          "end": 4.493
+        },
+        {
+          "text": "and",
+          "start": 5.004,
+          "end": 5.178
+        },
+        {
+          "text": "moderate",
+          "start": 5.248,
+          "end": 5.666
+        },
+        {
+          "text": "is",
+          "start": 5.712,
+          "end": 5.851
+        },
+        {
+          "text": "forty-five",
+          "start": 5.933,
+          "end": 6.513
+        },
+        {
+          "text": "thousand",
+          "start": 6.548,
+          "end": 6.943
+        },
+        {
+          "text": "four",
+          "start": 7.059,
+          "end": 7.291
+        },
+        {
+          "text": "hundred.",
+          "start": 7.338,
+          "end": 8.034
+        }
+      ]
+    },
+    {
+      "id": "l34",
+      "path": "assets/voice/l34.wav",
+      "duration_s": 5.062,
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.209
+        },
+        {
+          "text": "together",
+          "start": 0.267,
+          "end": 0.72
+        },
+        {
+          "text": "they",
+          "start": 1.045,
+          "end": 1.219
+        },
+        {
+          "text": "sit",
+          "start": 1.289,
+          "end": 1.521
+        },
+        {
+          "text": "well",
+          "start": 1.591,
+          "end": 1.8
+        },
+        {
+          "text": "above",
+          "start": 1.846,
+          "end": 2.067
+        },
+        {
+          "text": "the",
+          "start": 2.09,
+          "end": 2.159
+        },
+        {
+          "text": "minimum,",
+          "start": 2.194,
+          "end": 2.74
+        },
+        {
+          "text": "and",
+          "start": 3.123,
+          "end": 3.297
+        },
+        {
+          "text": "most",
+          "start": 3.39,
+          "end": 3.634
+        },
+        {
+          "text": "of",
+          "start": 3.68,
+          "end": 3.727
+        },
+        {
+          "text": "the",
+          "start": 3.762,
+          "end": 3.843
+        },
+        {
+          "text": "way",
+          "start": 3.889,
+          "end": 4.075
+        },
+        {
+          "text": "to",
+          "start": 4.145,
+          "end": 4.226
+        },
+        {
+          "text": "moderate.",
+          "start": 4.296,
+          "end": 5.062
+        }
+      ]
+    },
+    {
+      "id": "l35",
+      "path": "assets/voice/l35.wav",
+      "duration_s": 7.338,
+      "words": [
+        {
+          "text": "If",
+          "start": 0,
+          "end": 0.139
+        },
+        {
+          "text": "your",
+          "start": 0.197,
+          "end": 0.36
+        },
+        {
+          "text": "own",
+          "start": 0.43,
+          "end": 0.639
+        },
+        {
+          "text": "number",
+          "start": 0.708,
+          "end": 1.01
+        },
+        {
+          "text": "is",
+          "start": 1.08,
+          "end": 1.161
+        },
+        {
+          "text": "below",
+          "start": 1.231,
+          "end": 1.509
+        },
+        {
+          "text": "those",
+          "start": 1.579,
+          "end": 1.8
+        },
+        {
+          "text": "rungs,",
+          "start": 1.846,
+          "end": 2.368
+        },
+        {
+          "text": "that",
+          "start": 2.879,
+          "end": 3.088
+        },
+        {
+          "text": "isn't",
+          "start": 3.181,
+          "end": 3.506
+        },
+        {
+          "text": "a",
+          "start": 3.564,
+          "end": 3.599
+        },
+        {
+          "text": "failing.",
+          "start": 3.68,
+          "end": 4.272
+        },
+        {
+          "text": "It's",
+          "start": 4.783,
+          "end": 4.981
+        },
+        {
+          "text": "where",
+          "start": 5.016,
+          "end": 5.19
+        },
+        {
+          "text": "the",
+          "start": 5.224,
+          "end": 5.294
+        },
+        {
+          "text": "middle",
+          "start": 5.387,
+          "end": 5.712
+        },
+        {
+          "text": "of",
+          "start": 5.77,
+          "end": 5.851
+        },
+        {
+          "text": "the",
+          "start": 5.898,
+          "end": 5.968
+        },
+        {
+          "text": "country",
+          "start": 6.026,
+          "end": 6.409
+        },
+        {
+          "text": "stands.",
+          "start": 6.478,
+          "end": 7.338
+        }
+      ]
+    },
+    {
+      "id": "l36",
+      "path": "assets/voice/l36.wav",
+      "duration_s": 10.077,
+      "words": [
+        {
+          "text": "This",
+          "start": 0,
+          "end": 0.255
+        },
+        {
+          "text": "is",
+          "start": 0.325,
+          "end": 0.418
+        },
+        {
+          "text": "general",
+          "start": 0.488,
+          "end": 0.894
+        },
+        {
+          "text": "information,",
+          "start": 0.987,
+          "end": 1.8
+        },
+        {
+          "text": "not",
+          "start": 2.043,
+          "end": 2.287
+        },
+        {
+          "text": "advice,",
+          "start": 2.322,
+          "end": 2.961
+        },
+        {
+          "text": "and",
+          "start": 3.135,
+          "end": 3.297
+        },
+        {
+          "text": "the",
+          "start": 3.344,
+          "end": 3.413
+        },
+        {
+          "text": "sums",
+          "start": 3.46,
+          "end": 3.808
+        },
+        {
+          "text": "are",
+          "start": 3.855,
+          "end": 3.936
+        },
+        {
+          "text": "kept",
+          "start": 3.971,
+          "end": 4.191
+        },
+        {
+          "text": "simple",
+          "start": 4.226,
+          "end": 4.586
+        },
+        {
+          "text": "on",
+          "start": 4.621,
+          "end": 4.714
+        },
+        {
+          "text": "purpose:",
+          "start": 4.783,
+          "end": 5.41
+        },
+        {
+          "text": "no",
+          "start": 6.107,
+          "end": 6.304
+        },
+        {
+          "text": "tax,",
+          "start": 6.374,
+          "end": 6.908
+        },
+        {
+          "text": "no",
+          "start": 7.059,
+          "end": 7.221
+        },
+        {
+          "text": "growth,",
+          "start": 7.303,
+          "end": 7.86
+        },
+        {
+          "text": "and",
+          "start": 8.139,
+          "end": 8.29
+        },
+        {
+          "text": "a",
+          "start": 8.336,
+          "end": 8.359
+        },
+        {
+          "text": "full",
+          "start": 8.452,
+          "end": 8.777
+        },
+        {
+          "text": "State",
+          "start": 8.87,
+          "end": 9.218
+        },
+        {
+          "text": "Pension.",
+          "start": 9.265,
+          "end": 10.077
+        }
+      ]
+    },
+    {
+      "id": "l37",
+      "path": "assets/voice/l37.wav",
+      "duration_s": 9.985,
+      "words": [
+        {
+          "text": "So,",
+          "start": 0,
+          "end": 0.372
+        },
+        {
+          "text": "three",
+          "start": 0.418,
+          "end": 0.673
+        },
+        {
+          "text": "numbers.",
+          "start": 0.72,
+          "end": 1.324
+        },
+        {
+          "text": "Eighty-six",
+          "start": 1.382,
+          "end": 1.927
+        },
+        {
+          "text": "thousand",
+          "start": 1.985,
+          "end": 2.368
+        },
+        {
+          "text": "eight",
+          "start": 2.485,
+          "end": 2.705
+        },
+        {
+          "text": "hundred",
+          "start": 2.74,
+          "end": 3.007
+        },
+        {
+          "text": "pounds",
+          "start": 3.042,
+          "end": 3.344
+        },
+        {
+          "text": "in",
+          "start": 3.379,
+          "end": 3.437
+        },
+        {
+          "text": "the",
+          "start": 3.46,
+          "end": 3.529
+        },
+        {
+          "text": "middle.",
+          "start": 3.553,
+          "end": 4.04
+        },
+        {
+          "text": "A",
+          "start": 4.319,
+          "end": 4.4
+        },
+        {
+          "text": "hundred",
+          "start": 4.481,
+          "end": 4.748
+        },
+        {
+          "text": "and",
+          "start": 4.783,
+          "end": 4.853
+        },
+        {
+          "text": "twenty-five",
+          "start": 4.899,
+          "end": 5.503
+        },
+        {
+          "text": "thousand",
+          "start": 5.55,
+          "end": 5.933
+        },
+        {
+          "text": "for",
+          "start": 5.979,
+          "end": 6.095
+        },
+        {
+          "text": "him.",
+          "start": 6.153,
+          "end": 6.548
+        },
+        {
+          "text": "Fifty-seven",
+          "start": 7.059,
+          "end": 7.744
+        },
+        {
+          "text": "thousand",
+          "start": 7.814,
+          "end": 8.22
+        },
+        {
+          "text": "five",
+          "start": 8.394,
+          "end": 8.707
+        },
+        {
+          "text": "hundred",
+          "start": 8.742,
+          "end": 9.044
+        },
+        {
+          "text": "for",
+          "start": 9.091,
+          "end": 9.207
+        },
+        {
+          "text": "her.",
+          "start": 9.288,
+          "end": 9.985
+        }
+      ]
+    },
+    {
+      "id": "l37b",
+      "path": "assets/voice/l37b.wav",
+      "duration_s": 4.319,
+      "words": [
+        {
+          "text": "If",
+          "start": 0,
+          "end": 0.174
+        },
+        {
+          "text": "this",
+          "start": 0.221,
+          "end": 0.372
+        },
+        {
+          "text": "was",
+          "start": 0.43,
+          "end": 0.569
+        },
+        {
+          "text": "useful,",
+          "start": 0.65,
+          "end": 1.312
+        },
+        {
+          "text": "a",
+          "start": 1.753,
+          "end": 1.869
+        },
+        {
+          "text": "like",
+          "start": 1.985,
+          "end": 2.38
+        },
+        {
+          "text": "helps",
+          "start": 2.589,
+          "end": 2.833
+        },
+        {
+          "text": "other",
+          "start": 2.902,
+          "end": 3.123
+        },
+        {
+          "text": "people",
+          "start": 3.17,
+          "end": 3.46
+        },
+        {
+          "text": "find",
+          "start": 3.506,
+          "end": 3.75
+        },
+        {
+          "text": "it.",
+          "start": 3.82,
+          "end": 4.319
+        }
+      ]
+    },
+    {
+      "id": "l38",
+      "path": "assets/voice/l38.wav",
+      "duration_s": 8.452,
+      "words": [
+        {
+          "text": "The",
+          "start": 0,
+          "end": 0.151
+        },
+        {
+          "text": "gap",
+          "start": 0.221,
+          "end": 0.464
+        },
+        {
+          "text": "between",
+          "start": 0.534,
+          "end": 0.859
+        },
+        {
+          "text": "those",
+          "start": 0.906,
+          "end": 1.103
+        },
+        {
+          "text": "last",
+          "start": 1.161,
+          "end": 1.428
+        },
+        {
+          "text": "two",
+          "start": 1.463,
+          "end": 1.695
+        },
+        {
+          "text": "is",
+          "start": 1.846,
+          "end": 2.02
+        },
+        {
+          "text": "the",
+          "start": 2.067,
+          "end": 2.136
+        },
+        {
+          "text": "real",
+          "start": 2.206,
+          "end": 2.438
+        },
+        {
+          "text": "story.",
+          "start": 2.508,
+          "end": 3.135
+        },
+        {
+          "text": "Next",
+          "start": 4.087,
+          "end": 4.331
+        },
+        {
+          "text": "time:",
+          "start": 4.365,
+          "end": 4.76
+        },
+        {
+          "text": "what",
+          "start": 5.457,
+          "end": 5.654
+        },
+        {
+          "text": "retired",
+          "start": 5.735,
+          "end": 6.258
+        },
+        {
+          "text": "people",
+          "start": 6.304,
+          "end": 6.583
+        },
+        {
+          "text": "in",
+          "start": 6.618,
+          "end": 6.687
+        },
+        {
+          "text": "Britain",
+          "start": 6.734,
+          "end": 7.105
+        },
+        {
+          "text": "actually",
+          "start": 7.175,
+          "end": 7.616
+        },
+        {
+          "text": "spend.",
+          "start": 7.674,
+          "end": 8.452
+        }
+      ]
+    }
+  ],
+  "music": {
+    "path": "assets/bgm/track.mp3",
+    "duration_s": 59,
+    "volume": 0.14
+  }
+}

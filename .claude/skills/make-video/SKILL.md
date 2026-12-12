@@ -49,7 +49,36 @@ Every figure the film shows or says, each with its source and date in `sources`.
 
 - One line per sentence or two, about 19 spoken words at most. Speech runs about 2.2 words a second; 150 words is roughly a minute.
 - `{shown|spoken}`: captions show the first part, the voice says the second. Use it for every number, symbol and abbreviation.
-- One idea worked through one concrete example. Open on the question, not on an introduction. The last line is the one idea, in one sentence.
+- One idea worked through one concrete example. The last line is the one idea, in one sentence.
+
+### Study the winners first
+
+Before writing, pull the transcripts of two or three videos from the idea's evidence list and note how each opens, where it re-hooks and how it ends: `python pipeline/research/yt_transcript.py <video id> <video id> --out research/transcripts`. Take patterns only, never wording, and check that our treatment is not the same as a video already out there: if it is, change the route through the facts. Findings so far are in `research/transcripts/ANALYSIS.md`. Aim for about 160 spoken words a minute, the pace of the winners.
+
+### Story and hook: write these before the lines
+
+Load the `hook-writing`, `script-structure` and `youtube-scriptwriting` skills if they are installed (README, Setup) and follow them. Whether or not they are, every script meets these:
+
+**The hook is the first 30 seconds and is written first, in at least three versions, and the person picks.**
+
+- The first sentence delivers on the title: the viewer clicked for that, so the first three seconds say or show it. No greeting, no channel name, no "in this video", no logo sting.
+- It opens a question the viewer has to stay to get answered, and the answer is held back until the body. State the stakes: why this matters to them.
+- Front-load the most surprising sourced fact. Score each fact from `data.json` by how many viewers would not know it; the highest goes in the hook or is teased there.
+- Three steps in under 30 seconds: a situation the viewer recognises (2 to 5 s); the unexpected fact or turn (3 to 8 s); why this video settles it (5 to 15 s).
+- Voice, picture and on-screen text say the same thing. Write the hook as a table: what is said, what is drawn, the 3 to 5 words on screen. Text appears within 5 seconds.
+- Concrete over vague: a number or a named thing, never "this changes everything".
+- It must be true. The hook may not promise what the figures do not show; an older or worried audience is easy to mislead.
+
+**The body keeps earning the next section.**
+
+- Pick one structure and name it in `script.json` (`"structure"`): problem then answer; a list; a comparison; a single case followed through.
+- A re-hook at least every 60 to 90 seconds: a new question, a "but", a tease of what the next section shows. Never more than 3 minutes without one.
+- Set up, hold, pay off: raise a question a section before answering it.
+- Order points second-best first, best second, the rest after.
+- Written for the ear: short sentences, plain words, active voice. Say a hard idea twice, the second time simpler.
+- The ending sums up in one line, then opens the next question the channel will answer. No "like and subscribe" before the end.
+
+**Then check the draft:** cut any line that is a tangent; read the hook aloud against a clock; confirm every figure said is in `data.json`.
 - Show the three storylines step from `/hyperframes` (`references/story.md`) to the person for a new film unless they asked for no stops.
 
 ## 3. Voice: `narration.json`

@@ -1,5 +1,5 @@
 // ElevenLabs. Needs ELEVENLABS_API_KEY in the environment and a voice id in script.json ("voice": { "provider": "elevenlabs", "id": "<voice id>" }).
-// NOT YET RUN in this project: written against ElevenLabs' "text to speech with timestamps" endpoint; check the first run.
+// Run 2026-12-12 with the premade voices George and Daniel: audio and word timings both work. Library ("professional") voices need a paid ElevenLabs plan.
 import fs from "node:fs";
 
 export async function synth({ text, out, voice, run }) {
@@ -9,7 +9,7 @@ export async function synth({ text, out, voice, run }) {
   const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}/with-timestamps`, {
     method: "POST",
     headers: { "xi-api-key": key, "Content-Type": "application/json" },
-    body: JSON.stringify({ text, model_id: process.env.ELEVENLABS_MODEL || "eleven_multilingual_v2" }),
+    body: JSON.stringify({ text, model_id: process.env.ELEVENLABS_MODEL || "eleven_turbo_v2_5" }),
   });
   if (!r.ok) throw new Error(`elevenlabs ${r.status}: ${(await r.text()).slice(0, 300)}`);
   const j = await r.json();

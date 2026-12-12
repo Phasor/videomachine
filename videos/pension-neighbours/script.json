@@ -1,0 +1,55 @@
+{
+  "title": "The Middle Pension in Britain Is £86,800. Here's What It Actually Buys",
+  "structure": "comparison: one line-up, then two cases (the middle man and the middle woman) followed up the same ladder",
+  "status": "approved by the owner 2026-12-12",
+  "voice": { "provider": "elevenlabs", "id": "AeRdCCKzvd23BpJoofzx" },
+  "music": { "file": "assets/bgm/track.mp3", "volume": 0.14 },
+  "lines": [
+    { "id": "l1", "section": "hook", "text": "{£86,800|Eighty-six thousand, eight hundred pounds}." },
+    { "id": "l2", "section": "hook", "text": "That's the pension of the person in the middle, out of everyone in Britain aged {55 to 64|fifty-five to sixty-four}." },
+    { "id": "l3", "section": "hook", "text": "Turned into an income for life, it pays about {£125|a hundred and twenty-five pounds} a week." },
+    { "id": "l4", "section": "hook", "text": "And that middle number is hiding two very different people." },
+    { "id": "l5", "section": "hook", "text": "So who are they, and what can each of them actually afford? Let's do the maths." },
+
+    { "id": "l6", "section": "line-up", "text": "Start with a line-up. Take {100|a hundred} people in Britain who are nearly at retirement." },
+    { "id": "l7", "section": "line-up", "text": "Stand them in a row, from the smallest pension to the biggest." },
+    { "id": "l8", "section": "line-up", "text": "The first {21|twenty-one} have no private pension at all. For them, it's the State Pension and nothing else." },
+    { "id": "l9", "section": "line-up", "text": "Walk along the row to the person standing exactly in the middle. That's our {£86,800|eighty-six thousand, eight hundred pounds}." },
+    { "id": "l10", "section": "line-up", "text": "It's the middle, not the average, because a few very big pensions would drag an average up." },
+    { "id": "l11", "section": "line-up", "text": "One thing to know. That figure counts every kind of pension, including final salary schemes, valued as if they were a pot." },
+
+    { "id": "l12", "section": "what a pot buys", "text": "Now, what does a pot actually buy? Have a guess, and put it in the comments before I show you." },
+    { "id": "l13", "section": "what a pot buys", "text": "In November, {£100,000|a hundred thousand pounds} at {65|sixty-five} bought a guaranteed income of about {£7,500|seven and a half thousand pounds} a year, for life." },
+    { "id": "l14", "section": "what a pot buys", "text": "So the middle pension buys roughly {£6,500|six and a half thousand pounds} a year. That's the {£125|hundred and twenty-five pounds} a week." },
+    { "id": "l15", "section": "what a pot buys", "text": "Underneath it sits the floor: the full State Pension." },
+    { "id": "l15b", "section": "what a pot buys", "text": "{£241.30|Two hundred and forty-one pounds thirty} a week, or about {£12,550|twelve and a half thousand pounds} a year." },
+    { "id": "l16", "section": "what a pot buys", "text": "And here's the ladder to measure against. The Retirement Living Standards price three lifestyles for one person, not counting rent or a mortgage." },
+    { "id": "l17", "section": "what a pot buys", "text": "Minimum: {£13,900|thirteen thousand nine hundred pounds} a year. Moderate: {£32,700|thirty-two thousand seven hundred}. Comfortable: {£45,400|forty-five thousand four hundred}." },
+    { "id": "l18", "section": "what a pot buys", "text": "Notice that the full State Pension, on its own, stops just short of the bottom rung." },
+
+    { "id": "l19", "section": "the split", "text": "But here's what the middle number hides. Split that row into men and women, and find the middle of each." },
+    { "id": "l20", "section": "the split", "text": "The middle man has {£125,000|a hundred and twenty-five thousand pounds}." },
+    { "id": "l21", "section": "the split", "text": "The middle woman has {£57,500|fifty-seven thousand five hundred}. Less than half." },
+    { "id": "l22", "section": "the split", "text": "Same country. Same age. Less than half the pension." },
+    { "id": "l23", "section": "the split", "text": "So picture two neighbours on the same street, both about to retire." },
+
+    { "id": "l24", "section": "up the ladder", "text": "First, him. His pot buys about {£9,350|nine thousand three hundred and fifty pounds} a year." },
+    { "id": "l25", "section": "up the ladder", "text": "Add a full State Pension, and he's on about {£21,900|twenty-one thousand nine hundred pounds} a year, before tax." },
+    { "id": "l26", "section": "up the ladder", "text": "That clears the minimum comfortably. But moderate is still nearly {£11,000|eleven thousand pounds} a year away." },
+    { "id": "l27", "section": "up the ladder", "text": "Now her. Her pot buys about {£4,300|four thousand three hundred pounds} a year." },
+    { "id": "l28", "section": "up the ladder", "text": "With a full State Pension, that's about {£16,850|sixteen thousand eight hundred and fifty pounds}." },
+    { "id": "l29", "section": "up the ladder", "text": "She clears the minimum too. But for her, the State Pension is three quarters of everything she has." },
+
+    { "id": "l30", "section": "together", "text": "So is the middle of Britain heading for a bare-minimum retirement? Not quite. And this is the part that matters." },
+    { "id": "l31", "section": "together", "text": "Most people don't retire alone. Put our two neighbours in one house." },
+    { "id": "l32", "section": "together", "text": "Together they have about {£38,750|thirty-eight thousand seven hundred and fifty pounds} a year." },
+    { "id": "l33", "section": "together", "text": "For a couple, the minimum is {£22,500|twenty-two thousand five hundred pounds}, and moderate is {£45,400|forty-five thousand four hundred}." },
+    { "id": "l34", "section": "together", "text": "So together they sit well above the minimum, and most of the way to moderate." },
+    { "id": "l35", "section": "together", "text": "If your own number is below those rungs, that isn't a failing. It's where the middle of the country stands." },
+
+    { "id": "l36", "section": "close", "text": "This is general information, not advice, and the sums are kept simple on purpose: no tax, no growth, and a full State Pension." },
+    { "id": "l37", "section": "close", "text": "So, three numbers. {£86,800|Eighty-six thousand eight hundred pounds} in the middle. {£125,000|A hundred and twenty-five thousand} for him. {£57,500|Fifty-seven thousand five hundred} for her." },
+    { "id": "l37b", "section": "close", "text": "If this was useful, a like helps other people find it." },
+    { "id": "l38", "section": "close", "text": "The gap between those last two is the real story. Next time: what retired people in Britain actually spend." }
+  ]
+}

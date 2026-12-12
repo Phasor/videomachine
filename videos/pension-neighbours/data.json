@@ -1,0 +1,41 @@
+{
+  "note": "Every figure the film shows or says. 'derived' figures are arithmetic on sourced ones and are labelled as illustrations on screen. Figures read from the sources on 2026-12-12.",
+  "pension": {
+    "ageBand": "55 to 64",
+    "area": "Great Britain",
+    "period": "April 2020 to March 2022",
+    "shareWithPrivatePension": 79,
+    "noPrivatePensionPer100": 21,
+    "medianAll": 86800,
+    "medianMen": 125000,
+    "medianWomen": 57500,
+    "definition": "Median private pension wealth (active, preserved or in payment) of all individuals aged 55 to 64, including those with none. Includes defined benefit pensions, valued by the ONS."
+  },
+  "statePension": { "weekly": 241.30, "taxYear": "2026 to 2027", "annualDerived": 12548 },
+  "annuity": { "pot": 100000, "age": 65, "annual": 7483, "type": "single life, level, 10-year guarantee, no health conditions", "asAt": "November 2026", "provider": "Legal & General" },
+  "standards": {
+    "published": "3 June 2026",
+    "one": { "minimum": 13900, "moderate": 32700, "comfortable": 45400 },
+    "two": { "minimum": 22500, "moderate": 45400, "comfortable": 62700 },
+    "excludes": "rent and mortgage payments, social care; they are spending, so tax comes on top"
+  },
+  "derived": {
+    "how": "pot x 7,483 / 100,000 for the income a pot buys; plus 241.30 x 52 for a full State Pension. Before tax, no investment growth.",
+    "middleIncome": 6495,
+    "middleWeekly": 125,
+    "hisPotIncome": 9354,
+    "hisTotal": 21900,
+    "hisGapToModerate": 10800,
+    "herPotIncome": 4303,
+    "herTotal": 16850,
+    "herStatePensionShare": "about three quarters (12,548 of 16,850)",
+    "togetherTotal": 38750,
+    "statePensionShortOfMinimum": 1352
+  },
+  "sources": [
+    { "what": "Pension wealth by age and sex (Table 6.10)", "who": "Office for National Statistics, Wealth and Assets Survey Round 8", "published": "24 January 2025", "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/pensionwealthwealthingreatbritain", "caution": "ONS notice of 3 December 2026: errors affect Rounds 7 and 8 and corrected tables are to follow, so these may be revised. Accredited status suspended from Round 8." },
+    { "what": "Full new State Pension rate", "who": "GOV.UK", "url": "https://www.gov.uk/new-state-pension/what-youll-get", "caution": "The mean actually paid was 216.42 a week at March 2026 (DWP): not everyone gets the full rate." },
+    { "what": "Retirement Living Standards 2026", "who": "Pensions UK and Loughborough University", "published": "3 June 2026", "url": "https://retirementlivingstandards.org.uk/news/2026-rls-update" },
+    { "what": "Annuity income for a 100,000 pot at 65", "who": "Legal & General", "url": "https://www.legalandgeneral.com/retirement/pension-annuity/best-annuity-rates/", "caution": "One provider's quote for one month; rates change." }
+  ]
+}

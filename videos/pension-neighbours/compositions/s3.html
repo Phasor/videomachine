@@ -1,0 +1,144 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #EDEAF7; font-family: "Montserrat", sans-serif; }
+    .s3-svg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; --sw: 5px; --ink: #151515; }
+    .s3-ln { stroke: var(--ink); stroke-width: var(--sw); vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+    .s3-ln2 { stroke: var(--ink); stroke-width: calc(var(--sw) * 0.7); vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+    .s3-t { font-family: "Montserrat", sans-serif; font-weight: 900; fill: #151515; }
+    .s3-h { position: absolute; font-weight: 900; color: #151515; line-height: 1; white-space: nowrap; }
+      .s3-h { opacity: 0; }
+      .s3-box { background: #FFE14A; border: 6px solid #151515; border-radius: 22px; padding: 10px 30px; display: inline-block; }
+      .s3-card { background: #FFFFFF; border: 6px solid #151515; border-radius: 26px; }
+      .s3-sm { font-weight: 700; color: #4A4860; }
+      #s3-guess { left: 560px; top: 110px; font-size: 104px; }
+      #s3-pot, #s3-pot2 { left: 640px; width: 480px; top: 742px; text-align: center; font-size: 70px; }
+      #s3-pot2s { left: 640px; width: 480px; top: 822px; text-align: center; font-size: 30px; }
+      #s3-inc, #s3-inc2 { left: 1250px; top: 430px; font-size: 124px; }
+      #s3-incs { left: 1256px; top: 566px; font-size: 46px; }
+      #s3-src { left: 1256px; top: 632px; width: 610px; font-size: 28px; white-space: normal; line-height: 1.25; }
+      #s3-week { left: 1250px; top: 728px; font-size: 60px; }
+      #s3-ttl { left: 560px; top: 46px; font-size: 54px; }
+      #s3-ttls { left: 562px; top: 108px; font-size: 28px; }
+      #s3-spw { left: 1000px; top: 704px; font-size: 62px; }
+      #s3-spy { left: 1000px; top: 778px; font-size: 44px; }
+  </style>
+  <div id="root" data-composition-id="s3" data-width="1920" data-height="1080">
+    <svg id="s3-svg" class="s3-svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+        <g id="s3-a">
+          <g id="s3-jar" opacity="0"><rect x="770" y="420" width="220" height="290" rx="34" fill="#DDF1F8" stroke="#151515" stroke-width="6" /><ellipse cx="880" cy="672" rx="74" ry="15" fill="#FFE14A" stroke="#151515" stroke-width="4" /><ellipse cx="880" cy="646" rx="74" ry="15" fill="#FFE14A" stroke="#151515" stroke-width="4" /><ellipse cx="880" cy="620" rx="74" ry="15" fill="#FFE14A" stroke="#151515" stroke-width="4" /><ellipse cx="880" cy="594" rx="74" ry="15" fill="#FFE14A" stroke="#151515" stroke-width="4" /><ellipse cx="880" cy="568" rx="74" ry="15" fill="#FFE14A" stroke="#151515" stroke-width="4" />
+            <rect x="790" y="384" width="180" height="44" rx="12" fill="#B98A62" stroke="#151515" stroke-width="6" /><path d="M800 470 v150" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".8" /></g>
+          <g id="s3-bubble" opacity="0"><path d="M1240 150 h250 a30 30 0 0 1 30 30 v110 a30 30 0 0 1 -30 30 h-150 l-50 46 v-46 h-50 a30 30 0 0 1 -30 -30 v-110 a30 30 0 0 1 30 -30 z" fill="#FFFFFF" stroke="#151515" stroke-width="6" stroke-linejoin="round" />
+            <circle cx="1310" cy="236" r="13" fill="#151515" /><circle cx="1366" cy="236" r="13" fill="#151515" /><circle cx="1422" cy="236" r="13" fill="#151515" /></g>
+          <path id="s3-arr" d="M1040 560 H1190 m-26 -18 l30 18 l-30 18" fill="none" stroke="#151515" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0" />
+        </g>
+        <g id="s3-b"><g id="s3-axis" opacity="0"><line x1="560" x2="560" y1="860" y2="150" stroke="#151515" stroke-width="5" stroke-linecap="round" /><line x1="560" x2="1790" y1="860" y2="860" stroke="#151515" stroke-width="5" stroke-linecap="round" /></g><g id="s3-rung0" opacity="0"><line x1="580" x2="1790" y1="658.45" y2="658.45" stroke="#151515" stroke-width="5" stroke-dasharray="4 16" stroke-linecap="round" /><text id="s3-rl0" class="s3-t" x="1790" y="642.45" font-size="38" text-anchor="end" >MINIMUM £13,900</text></g><g id="s3-rung1" opacity="0"><line x1="580" x2="1790" y1="385.85" y2="385.85" stroke="#151515" stroke-width="5" stroke-dasharray="4 16" stroke-linecap="round" /><text id="s3-rl1" class="s3-t" x="1790" y="369.85" font-size="38" text-anchor="end" >MODERATE £32,700</text></g><g id="s3-rung2" opacity="0"><line x1="580" x2="1790" y1="201.7" y2="201.7" stroke="#151515" stroke-width="5" stroke-dasharray="4 16" stroke-linecap="round" /><text id="s3-rl2" class="s3-t" x="1790" y="185.7" font-size="38" text-anchor="end" >COMFORTABLE £45,400</text></g>
+          <rect id="s3-sp" x="700" y="678.054" width="260" height="181.946" fill="#9DB7F5" stroke="#151515" stroke-width="5" stroke-linejoin="round" opacity="0" />
+          <g id="s3-spl" opacity="0"><text id="s3-spt1" class="s3-t" x="830" y="760" font-size="30" text-anchor="middle" >FULL STATE</text><text id="s3-spt2" class="s3-t" x="830" y="796" font-size="30" text-anchor="middle" >PENSION</text></g>
+          <g id="s3-gap" opacity="0"><path d="M980 660.45 v15.604" stroke="#D9433B" stroke-width="10" stroke-linecap="round" />
+            <rect x="1004" y="624.45" width="330" height="60" rx="14" fill="#FFFFFF" stroke="#151515" stroke-width="5" /><text id="s3-gapt" class="s3-t" x="1169" y="666.45" font-size="36" text-anchor="middle" fill="#D9433B">JUST SHORT</text></g>
+        </g>
+        <g id="s3-n1"><g id="s3n1" data-character="neighbour" data-view="bust" transform="translate(110 400) scale(1)"><defs><clipPath id="s3n1-face"><rect x="122" y="96" width="156" height="174" rx="72"/></clipPath><clipPath id="s3n1-torso"><path d="M62 480 Q66 335 150 312 L250 312 Q334 335 338 480 Z"/></clipPath></defs>
+  <g data-part="arm-r-upper"><path d="M290 362 L330 452" fill="none" stroke="#151515" stroke-width="51" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 362 L330 452" fill="none" stroke="#2F3E6B" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g data-part="body"><rect x="175" y="250" width="50" height="70" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M178 268 h44 v14 q-22 10 -44 0 Z" fill="#DDAE84"/><path d="M62 480 Q66 335 150 312 L250 312 Q334 335 338 480 Z" fill="#2F3E6B" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <g clip-path="url(#s3n1-torso)"><path d="M262 300 Q300 400 286 490 L350 490 L350 300 Z" fill="#000" opacity=".13"/><path d="M92 372 Q100 350 132 334" fill="none" stroke="#40518A" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <path d="M106 392 Q116 436 112 480 M294 392 Q284 436 288 480" fill="none" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/>
+    <path d="M62 480 Q66 335 150 312 L250 312 Q334 335 338 480 Z" fill="none" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M158 312 L200 372 L242 312 Z" fill="#FFFFFF" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M172 314 L190 336 L200 322 L210 336 L228 314" fill="#FFFFFF" stroke="#151515" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M150 312 L172 356 L200 372 L228 356 L250 312 L236 312 L200 362 L164 312 Z" fill="#232F54" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M200 372 V430" fill="none" stroke="#151515" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><rect x="194" y="426" width="12" height="18" rx="3" fill="#C9CED6" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g data-part="head">
+    <circle cx="118" cy="196" r="18" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="282" cy="196" r="18" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M110 192 q8 -7 10 6 M290 192 q-8 -7 -10 6" fill="none" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="122" y="96" width="156" height="174" rx="72" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <g clip-path="url(#s3n1-face)">
+      <path d="M252 96 Q300 184 244 272 L290 272 L290 96 Z" fill="#000" opacity=".13"/>
+      <path d="M122 205 Q124 272 200 272 Q276 272 278 205 Q262 236 200 232 Q138 236 122 205 Z" fill="#6B4A32" opacity=".28"/>
+      <circle cx="146" cy="224" r="11" fill="#E89A8A" opacity=".45"/><circle cx="254" cy="224" r="11" fill="#E89A8A" opacity=".45"/>
+    </g>
+    <rect x="122" y="96" width="156" height="174" rx="72" fill="none" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M120 162 Q110 80 200 78 Q290 80 280 162 Q272 126 242 120 Q186 134 152 116 Q128 128 120 162 Z" fill="#5A3A22" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M150 104 Q192 86 240 98" fill="none" stroke="#80583A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M168 122 Q178 104 196 98 M222 124 Q238 110 258 112" fill="none" stroke="#3D2616" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <g data-part="eyes"><circle cx="168" cy="192" r="15" fill="#fff" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="163" cy="187" r="7" fill="#151515"/><circle cx="160.5" cy="184.5" r="2.4" fill="#fff"/><circle cx="232" cy="192" r="15" fill="#fff" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="227" cy="187" r="7" fill="#151515"/><circle cx="224.5" cy="184.5" r="2.4" fill="#fff"/></g>
+    <path d="M200 200 q-11 22 6 26" fill="none" stroke="#151515" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path data-part="brows" d="M148 170 Q168 162 188 170 M212 158 Q232 144 252 156" fill="none" stroke="#3D2616" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+    <g data-part="mouth"><path d="M184 243 Q204 247 222 236" fill="none" stroke="#151515" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g>
+  </g>
+  <g data-part="arm-r"><path d="M330 452 L236 306" fill="none" stroke="#151515" stroke-width="51" stroke-linecap="round" stroke-linejoin="round"/><path d="M330 452 L236 306" fill="none" stroke="#2F3E6B" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M242.5 316.1 L236 306" fill="none" stroke="#151515" stroke-width="53" stroke-linecap="round" stroke-linejoin="round"/><path d="M242.5 316.1 L236 306" fill="none" stroke="#232F54" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(231.7 299.3) rotate(-122.8)"><rect x="-4" y="-19" width="40" height="38" rx="17" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 -10 q6 4 0 8 M25 -1 q6 4 0 8 M24 8 q6 3 0 7" fill="none" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g></g></g></g>
+        <g id="s3-n2" opacity="0"><g id="s3n2" data-character="neighbour" data-view="bust" transform="translate(70 430) scale(0.92)"><defs><clipPath id="s3n2-face"><rect x="122" y="96" width="156" height="174" rx="72"/></clipPath><clipPath id="s3n2-torso"><path d="M62 480 Q66 335 150 312 L250 312 Q334 335 338 480 Z"/></clipPath></defs>
+  <g data-part="arm-l-upper"><path d="M110 362 L50 424" fill="none" stroke="#151515" stroke-width="51" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 362 L50 424" fill="none" stroke="#2F3E6B" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g data-part="body"><rect x="175" y="250" width="50" height="70" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M178 268 h44 v14 q-22 10 -44 0 Z" fill="#DDAE84"/><path d="M62 480 Q66 335 150 312 L250 312 Q334 335 338 480 Z" fill="#2F3E6B" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <g clip-path="url(#s3n2-torso)"><path d="M262 300 Q300 400 286 490 L350 490 L350 300 Z" fill="#000" opacity=".13"/><path d="M92 372 Q100 350 132 334" fill="none" stroke="#40518A" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <path d="M106 392 Q116 436 112 480 M294 392 Q284 436 288 480" fill="none" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/>
+    <path d="M62 480 Q66 335 150 312 L250 312 Q334 335 338 480 Z" fill="none" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M158 312 L200 372 L242 312 Z" fill="#FFFFFF" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M172 314 L190 336 L200 322 L210 336 L228 314" fill="#FFFFFF" stroke="#151515" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M150 312 L172 356 L200 372 L228 356 L250 312 L236 312 L200 362 L164 312 Z" fill="#232F54" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M200 372 V430" fill="none" stroke="#151515" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><rect x="194" y="426" width="12" height="18" rx="3" fill="#C9CED6" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  <g data-part="head">
+    <circle cx="118" cy="196" r="18" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="282" cy="196" r="18" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M110 192 q8 -7 10 6 M290 192 q-8 -7 -10 6" fill="none" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="122" y="96" width="156" height="174" rx="72" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <g clip-path="url(#s3n2-face)">
+      <path d="M252 96 Q300 184 244 272 L290 272 L290 96 Z" fill="#000" opacity=".13"/>
+      <path d="M122 205 Q124 272 200 272 Q276 272 278 205 Q262 236 200 232 Q138 236 122 205 Z" fill="#6B4A32" opacity=".28"/>
+      <circle cx="146" cy="224" r="11" fill="#E89A8A" opacity=".45"/><circle cx="254" cy="224" r="11" fill="#E89A8A" opacity=".45"/>
+    </g>
+    <rect x="122" y="96" width="156" height="174" rx="72" fill="none" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M120 162 Q110 80 200 78 Q290 80 280 162 Q272 126 242 120 Q186 134 152 116 Q128 128 120 162 Z" fill="#5A3A22" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M150 104 Q192 86 240 98" fill="none" stroke="#80583A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M168 122 Q178 104 196 98 M222 124 Q238 110 258 112" fill="none" stroke="#3D2616" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <g data-part="eyes"><circle cx="168" cy="192" r="15" fill="#fff" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="170" cy="193" r="7" fill="#151515"/><circle cx="167.5" cy="190.5" r="2.4" fill="#fff"/><circle cx="232" cy="192" r="15" fill="#fff" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="234" cy="193" r="7" fill="#151515"/><circle cx="231.5" cy="190.5" r="2.4" fill="#fff"/></g>
+    <path d="M200 200 q-11 22 6 26" fill="none" stroke="#151515" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path data-part="brows" d="M148 161 Q168 149 188 161 M212 161 Q232 149 252 161" fill="none" stroke="#3D2616" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+    <g data-part="mouth"><path d="M172 232 Q200 268 230 232 Z" fill="#fff" stroke="#151515" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M186 250 Q200 258 216 250" fill="none" stroke="#D98A8A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+  </g>
+  <g data-part="arm-l"><path d="M50 424 L62 300" fill="none" stroke="#151515" stroke-width="51" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 424 L62 300" fill="none" stroke="#2F3E6B" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/><path d="M60.8 311.9 L62 300" fill="none" stroke="#151515" stroke-width="53" stroke-linecap="round" stroke-linejoin="round"/><path d="M60.8 311.9 L62 300" fill="none" stroke="#232F54" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(62.8 292.0) rotate(-84.5)"><rect x="16" y="-17" width="50" height="17" rx="8.5" fill="#F3CDA8" stroke="#151515" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><rect x="-4" y="-19" width="40" height="38" rx="17" fill="#F3CDA8" stroke="#151515" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 -2 q7 4 0 9 M20 7 q7 3 0 8" fill="none" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="12" cy="17" rx="11" ry="7" fill="#F3CDA8" stroke="#151515" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g></g></g></g>
+      </svg>
+      <div id="s3-guess" class="s3-h">HAVE A <span class="s3-box">GUESS</span></div>
+      <div id="s3-pot" class="s3-h">£100,000</div>
+      <div id="s3-pot2" class="s3-h">£86,800</div>
+      <div id="s3-pot2s" class="s3-h s3-sm">THE MIDDLE PENSION</div>
+      <div id="s3-inc" class="s3-h">≈ £7,500</div>
+      <div id="s3-inc2" class="s3-h">≈ £6,500</div>
+      <div id="s3-incs" class="s3-h">A YEAR, FOR LIFE</div>
+      <div id="s3-src" class="s3-h s3-sm">Legal & General quote, age 65, November 2026: £7,483 a year per £100,000</div>
+      <div id="s3-week" class="s3-h"><span class="s3-box">= £125 A WEEK</span></div>
+      <div id="s3-ttl" class="s3-h">WHAT THREE RETIREMENTS COST A YEAR</div>
+      <div id="s3-ttls" class="s3-h s3-sm">one person, not counting rent or a mortgage · Retirement Living Standards, June 2026</div>
+      <div id="s3-spw" class="s3-h">£241.30 A WEEK</div>
+      <div id="s3-spy" class="s3-h s3-sm">≈ £12,550 a year</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const cam = (cx, cy, s, sx = 960, sy = 500) => ({ x: sx - cx * s, y: sy - cy * s, scale: s });
+      const wordsIn = (sel, at, gap = 0.08) =>
+        tl.fromTo(sel, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, stagger: gap, ease: "power2.out" }, at);
+
+        const show = (s, t, d = 0.3) => tl.to(s, { opacity: 1, duration: d, ease: "power2.out" }, t);
+        const hide = (s, t, d = 0.25) => tl.to(s, { opacity: 0, duration: d, ease: "power2.in" }, t);
+        const pop = (s, t) => { tl.to(s, { opacity: 1, duration: 0.2, ease: "power2.out" }, t); tl.fromTo(s, { scale: 0.7 }, { scale: 1, duration: 0.42, ease: "back.out(2)" }, t); };
+        const grow = (s, t, d = 0.7) => { tl.set(s, { opacity: 1 }, t); tl.fromTo(s, { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: d, ease: "power3.out" }, t); };
+        const C = {"guess":2.99,"comments":4.558,"l13":6.641,"n100":7.686,"n7":13.108,"l14":17.165,"n6":19.197,"n125":22.506,"l15":25.381,"floor":26.646,"n241":29.728,"n12":33.617,"l16":36.397,"ladder":37.152,"min":46.642,"mod":50.241,"com":54.223,"l18":58.234,"short":62.692};
+        pop("#s3-guess", C.guess - 0.3);
+        show("#s3-jar", 0.2, 0.4);
+        pop("#s3-bubble", C.comments - 0.3);
+        hide("#s3-guess, #s3-bubble", C.l13 - 0.1);
+        pop("#s3-pot", C.n100 - 0.15);
+        show("#s3-arr", C.n7 - 0.6);
+        pop("#s3-inc", C.n7 - 0.2); show("#s3-incs", C.n7 + 0.3); show("#s3-src", C.n7 + 0.5);
+        hide("#s3-pot, #s3-inc", C.l14 - 0.05, 0.2);
+        pop("#s3-pot2", C.l14 + 0.2); show("#s3-pot2s", C.l14 + 0.4);
+        pop("#s3-inc2", C.n6 - 0.2);
+        pop("#s3-week", C.n125 - 0.3);
+        hide("#s3-a, #s3-pot2, #s3-pot2s, #s3-inc2, #s3-incs, #s3-src, #s3-week, #s3-n1", C.l15 - 0.15);
+        show("#s3-n2", C.l15 + 0.1); show("#s3-axis", C.l15 + 0.1);
+        grow("#s3-sp", C.floor - 0.4, 0.8); show("#s3-spl", C.floor + 0.3);
+        pop("#s3-spw", C.n241 - 0.1); show("#s3-spy", C.n12 - 0.2);
+        show("#s3-ttl", C.ladder - 0.4); show("#s3-ttls", C.ladder + 0.2);
+        show("#s3-rung0", C.min - 0.15); show("#s3-rung1", C.mod - 0.15); show("#s3-rung2", C.com - 0.15);
+        tl.fromTo("#s3-rung0, #s3-rung1, #s3-rung2", { x: 60 }, { x: 0, duration: 0.4, ease: "power3.out", stagger: 0 }, C.min - 0.15);
+        hide("#s3-spw, #s3-spy", C.l18 - 0.1);
+        pop("#s3-gap", C.short - 0.5);
+      window.__timelines["s3"] = tl;
+    })();
+  </script>
+</template>

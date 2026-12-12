@@ -217,3 +217,22 @@ export function character({ id = "ch", view = "bust", face = "neutral", pose = "
   }
   return `<g id="${id}" data-character="neighbour" data-view="${view}" transform="translate(${x} ${y}) scale(${scale})">${inner}</g>`;
 }
+
+// ---- the second neighbour ---------------------------------------------------------------------------
+// The woman next door: the same drawing with her own hair and colours, so the two always match in style.
+// Works for the bust and front views.
+const HER = [
+  [C.jumper, "#2E8C86"], [C.jumperDark, "#226B66"], [C.jumperLight, "#48A8A1"],
+  [C.hairLight, "#D07A4E"], [C.hair, "#B5532A"], [C.brow, "#7A3418"],
+  [C.trousers, "#5B5F78"], [C.trousersDark, "#4A4E66"],
+];
+export function neighbourHer(opts = {}) {
+  let s = character(opts);
+  s = s.replace(/<path d="M122 205[^>]*fill="#6B4A32"[^>]*\/>/, ""); // no stubble
+  for (const [from, to] of HER) s = s.split(from).join(to);
+  const hair = "#B5532A";
+  // a bob behind the head, and lashes
+  s = s.replace('<g data-part="head">', `<rect x="100" y="72" width="200" height="218" rx="92" fill="${hair}" ${o()}/><g data-part="head">`);
+  s = s.replace('<path d="M200 200 q-11 22 6 26"', `<path d="M152 183 l-10 -5 M248 183 l10 -5" ${ln(4)}/><path d="M200 200 q-11 22 6 26"`);
+  return s.replace('data-character="neighbour"', 'data-character="neighbour-her"');
+}
