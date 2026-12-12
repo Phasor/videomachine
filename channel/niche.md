@@ -73,6 +73,13 @@ ONS (house prices, earnings, wealth and household surveys), HM Land Registry pri
 
 Flat cartoon infographic: thick dark outlines, pastel fills, lilac ground, one yellow accent; objects and numbers drawn in code; slow camera pushes and pans between beats; bold white capital captions with the spoken word highlighted in yellow; calm British narrator; figures on screen match the narration and carry a source line. Worked example: `videos/hundred-households`.
 
+**The character.** The channel has one recurring character, the Neighbour: a white man of about 40 with a brown side parting, stubble and a navy zip jumper. He is drawn once, in `pipeline/lib/character.mjs`, with fixed expressions (neutral, happy, shocked, worried, thinking) poses (idle, mug, point, think, shrug, present) and views (waist up, full body from the front, side on and behind). Every scene uses that drawing and never redraws him, so he is the same in every video. His sheet is `channel/character/sheet.png`; rebuild it with `node channel/character/make-sheet.mjs`.
+
+## Voice
+
+- **While testing (owner's decision, 2026-12-12): the free local voice.** In each video's `script.json`: `"voice": { "provider": "kokoro", "id": "bm_george" }`. Free and unlimited. Spell numbers out with `{shown|spoken}` markup.
+- **For published videos: ElevenLabs, Nathaniel**, voice id `AeRdCCKzvd23BpJoofzx`: `"voice": { "provider": "elevenlabs", "id": "AeRdCCKzvd23BpJoofzx" }`. Works through the pipeline (sample: `channel/voice/sample-nathaniel.wav`). Needs `ELEVENLABS_API_KEY` in `.env`. The account is on the Starter plan, about 37,000 characters a month, which is two to three 15-minute videos; publishing 3 to 4 a week needs a larger plan. Do not voice a full script with ElevenLabs without the owner's go-ahead.
+- ElevenLabs' built-in voices (George, Daniel) use the same paid allowance as Nathaniel, so they save nothing.
 ## Risks to manage
 
 - YouTube limits ad income for mass-produced, repetitive content. Many fast risers in this niche look mass-produced. Each video here needs its own research, figures and drawings.

@@ -12,6 +12,14 @@
 // measured from the audio with the local transcriber (npx hyperframes transcribe).
 import fs from "node:fs";
 import os from "node:os";
+// Keys live in the repo's .env (never committed). Load them unless already set in the environment.
+{
+  const f = new URL("../.env", import.meta.url);
+  if (fs.existsSync(f)) for (const l of fs.readFileSync(f, "utf8").split(/\r?\n/)) {
+    const m = l.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)$/);
+    if (m && m[2] && !process.env[m[1]]) process.env[m[1]] = m[2].trim().replace(/^["']|["']$/g, "");
+  }
+}
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { pathToFileURL, fileURLToPath } from "node:url";
