@@ -89,3 +89,14 @@ Flat cartoon infographic: thick dark outlines, pastel fills, lilac ground, one y
 ## Based on
 
 `research/2026-12-12-api-niche-uk-housing.md`, `research/2026-12-12-api-niche-uk-pensions.md`, `research/2026-12-12-api-niche-uk-money.md`, `research/2026-12-12-api-niche-us-money.md`, `research/2026-12-12-api-niche-business-explainers.md`, `research/2026-12-12-new-channels.md`, `research/channel-uk-finance-simplified.md`. Ad-rate sources: vidIQ, Fluxnote, TubeAnalytics, Crunch, 1of10 (all third-party estimates).
+
+## The channel on YouTube
+
+- **Name:** Mind the Pounds. **Handle:** @MindThePounds (looked free on 2026-12-12; confirm when creating). Chosen by the owner: a personal-finance name, so any UK money topic fits, not only housing and pensions.
+- **Tagline:** UK money, with the maths shown.
+- **Profile picture and banner:** `channel/brand/profile.png` and `channel/brand/banner.jpg`, drawn by `node channel/brand/make-brand.mjs`.
+- **Description (for the channel's About box):**
+
+  > Mind the Pounds takes one money question at a time and works it out in front of you: pensions, house prices, mortgages, pay, tax and the cost of living in the UK. Every figure comes from an official or named source, shown on screen and listed under each video. No hype, no scare stories, just the maths. New videos every week. General information only, not financial advice.
+
+- **Account:** a new channel under the owner's existing Google account. Phone verification is needed before custom thumbnails and videos over 15 minutes are allowed.

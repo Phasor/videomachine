@@ -232,7 +232,7 @@ export function neighbourHer(opts = {}) {
   for (const [from, to] of HER) s = s.split(from).join(to);
   const hair = "#B5532A";
   // a bob behind the head, and lashes
-  s = s.replace('<g data-part="head">', `<rect x="100" y="72" width="200" height="218" rx="92" fill="${hair}" ${o()}/><g data-part="head">`);
+  s = s.replace('<g data-part="head">', `<path d="M100 164 a100 92 0 0 1 200 0 V234 a16 16 0 0 1 -16 16 H116 a16 16 0 0 1 -16 -16 z" fill="${hair}" ${o()}/><g data-part="head">`);
   s = s.replace('<path d="M200 200 q-11 22 6 26"', `<path d="M152 183 l-10 -5 M248 183 l10 -5" ${ln(4)}/><path d="M200 200 q-11 22 6 26"`);
   return s.replace('data-character="neighbour"', 'data-character="neighbour-her"');
 }

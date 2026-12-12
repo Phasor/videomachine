@@ -19,3 +19,5 @@ research/transcripts/*
 channel/voice/*.wav
 channel/character/options*
 research/*.json
+**/thumbnails/
+channel/brand/banner-safe-area-preview.jpg

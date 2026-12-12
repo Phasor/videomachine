@@ -58,4 +58,5 @@ const mp4 = path.join("renders", `${name}.mp4`);
 run("render (about twice the video's length)", "node", [cli, "render", "--output", mp4.replace(/\\/g, "/"), "--quality", "standard"], dir);
 const loud = spawnSync("ffmpeg", ["-hide_banner", "-nostats", "-i", mp4, "-vn", "-af", "loudnorm=print_format=summary", "-f", "null", "-"], { cwd: dir, encoding: "utf8" });
 const lufs = /Input Integrated:\s+(-?[\d.]+)/.exec(loud.stderr || "")?.[1];
+console.log(run("upload sheet", "node", ["pipeline/upload-sheet.mjs", dir]).trim());
 console.log(`\nRendered ${path.join(dir, mp4)}\nMeasured loudness: ${lufs ?? "unknown"} LUFS (aim for about -16 to -14). Measured, not heard.`);
