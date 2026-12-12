@@ -24,7 +24,7 @@ Before starting a new video, ask the person with the question dialog (AskUserQue
 
 1. **Which idea?** Offer the ideas from the latest `channel/ideas/` file, the recommended one first, unless one was already named.
 2. **How long?** A short test of 1 to 2 minutes, or the full 8 to 12 minutes.
-3. **Which voice?** The free local voice, or a paid provider they have a key or plan for (see step 3). Say which ones are known to work in this repo.
+3. **Voice and character are not asked.** They were settled when the channel was set up: read "Voice" and "The character" in `channel/niche.md` and use them. If either is missing, run `/start-channel` for that step first. Only ask whether this is a test (free voice) or a video to publish (the channel's voice) when the channel records both.
 4. **Stop for approval, or run through?** Either stop at the storyline, the script and the first frames, or build to a rendered draft and review that.
 
 Later stops, when the person chose to be asked: the three storylines (step 2), the script before it is voiced, and frames from each scene before the render. At each, put the recommendation first.
@@ -124,6 +124,16 @@ node pipeline/build.mjs videos/<name>
 ```
 
 Run it after any change to the script, figures, narration or scenes. Do not edit `index.html` or `compositions/*.html` by hand: they are regenerated.
+
+## 5b. One command for the mechanical steps
+
+```bash
+node pipeline/make.mjs videos/<name>              # voice if the script changed, build, check, render, measure sound
+node pipeline/make.mjs videos/<name> --no-render  # stop after the check
+node pipeline/make.mjs videos/<name> --paid-voice # allow a paid voice to run: only with the owner's go-ahead`
+```
+
+It stops at the first failure and refuses to run a paid voice without the flag. It does not look at frames: still snapshot and look, as below.
 
 ## 6. Review, then render
 

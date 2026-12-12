@@ -6,12 +6,13 @@ This project researches and makes animated explainer videos for a YouTube channe
 
 1. Work out where the project is, from the files (do not ask them):
    - no `channel/niche.md` → the channel has no niche yet;
+   - a niche, but no character or voice recorded in `channel/niche.md` → the channel setup is unfinished;
    - a niche but no file in `channel/ideas/` → no video ideas yet;
    - ideas, but the newest idea list has no matching folder in `videos/` → ready to make a video;
    - a folder in `videos/` with no MP4 in its `renders/` → a video is in progress;
    - a finished MP4 → ready for the next idea or video.
 2. Tell them where things stand in one or two plain sentences, then offer the next step and the alternatives with the question dialog (AskUserQuestion), recommended option first. For example: "Your channel doesn't have a topic area yet. Shall we choose one?"
-3. When they pick, load and follow the matching skill yourself: `find-niche`, `video-ideas` or `make-video`. Never tell them to type a slash command.
+3. When they pick, load and follow the matching skill yourself. There are two ways in: setting up a channel (`start-channel`, which covers the topic area through `find-niche`, then the character and the voice) and making the next video for it (`video-ideas`, then `make-video`). Never tell them to type a slash command.
 
 They can also just say what they want in their own words ("I want to make a video about pensions", "what should the channel be about?", "the title is too small") and you route it.
 
