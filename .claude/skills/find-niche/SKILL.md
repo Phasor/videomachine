@@ -58,7 +58,19 @@ Read the "By query" table:
 
 Then open the top outliers and note the format (length, animated or presenter, title pattern). If the winners are all personalities on camera, an animated channel is unproven there: say so.
 
+## 2b. Earning potential: what new channels there have achieved
+
+The recommendation is ranked on earning potential, so measure it. With `YOUTUBE_API_KEY` in `.env` (step 2 then returns hundreds of videos per niche; use `--days 90 --per-query 50`, and `--region US` for US niches):
+
+```bash
+python pipeline/research/yt_new_channels.py research/<date>-niche-*.json --months 18 --out research/<date>-new-channels.md
+```
+
+For each niche it lists the channels created in the last 18 months that passed 1,000 subscribers, with their age, number of videos and views a month. From it, state per niche: how many new channels made it and how young they are (speed to monetisation), their median views a month, how many videos they had published (the upload pace it takes), and an estimated monthly ad income = views a month x ad rate per 1,000 views. Get the ad rate from a web search, cite it, give it as a range, and say it is an estimate: published rates conflict and YouTube publishes none. Check the channels' countries and languages: a niche whose winners serve a low-ad-rate audience earns less than its views suggest.
+
 ## 3. Compare and recommend
+
+Rank the candidates by estimated earnings and speed to monetisation. Fit, accuracy risk and off-limits topics are stated as costs against that ranking, not as the ranking.
 
 One table, a row per candidate: demand, openness to small channels, ad value (with source), data availability, fit for coded animation, risks (advice that needs care such as finance, health or legal; news that goes stale; topics YouTube restricts). Recommend one niche and one runner-up, with the reason in a sentence each. The person chooses.
 

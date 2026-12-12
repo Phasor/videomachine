@@ -1,0 +1,74 @@
+[
+  {
+    "query": "how company makes money",
+    "title": "It Turns Out Layoffs Have Consequences",
+    "channel": "How Money Works",
+    "subs": 1770000,
+    "views": 1166880,
+    "age_days": 1,
+    "minutes": 19.3,
+    "views_per_day": 1166880,
+    "outlier": 0.66,
+    "url": "https://www.youtube.com/watch?v=2zsPXbWKMwE"
+  },
+  {
+    "query": "how company makes money",
+    "title": "How Private Equity Actually Makes Money (The Full Breakdown)",
+    "channel": "The Finance Note ",
+    "subs": 1820,
+    "views": 206622,
+    "age_days": 62,
+    "minutes": 15.2,
+    "views_per_day": 3333,
+    "outlier": 113.53,
+    "url": "https://www.youtube.com/watch?v=RgC023QQNSQ"
+  },
+  {
+    "query": "business explained",
+    "title": "ALL of Business Simply Explained",
+    "channel": "20 Minute Professor",
+    "subs": 20,
+    "views": 188608,
+    "age_days": 73,
+    "minutes": 17.6,
+    "views_per_day": 2584,
+    "outlier": 9430.4,
+    "url": "https://www.youtube.com/watch?v=mIywpUKclBY"
+  },
+  {
+    "query": "business explained",
+    "title": "Simply Explaining Every Business Model",
+    "channel": "EverythingProfessor",
+    "subs": 726,
+    "views": 176912,
+    "age_days": 78,
+    "minutes": 15.9,
+    "views_per_day": 2268,
+    "outlier": 243.68,
+    "url": "https://www.youtube.com/watch?v=pESd5dDvbeA"
+  },
+  {
+    "query": "why company failed",
+    "title": "Every Reason Most Businesses Fail",
+    "channel": "EverythingProfessor",
+    "subs": 726000,
+    "views": 60577,
+    "age_days": 35,
+    "minutes": 15.2,
+    "views_per_day": 1731,
+    "outlier": 0.08,
+    "url": "https://www.youtube.com/watch?v=A3g0yCii1Dc"
+  },
+  {
+    "query": "how company makes money",
+    "title": "The Economics of Owning a Holding Company | How Holding Companies Make Money?",
+    "channel": "The Mister Finance",
+    "subs": 387,
+    "views": 6087,
+    "age_days": 69,
+    "minutes": 19.6,
+    "views_per_day": 88,
+    "outlier": 15.73,
+    "url": "https://www.youtube.com/watch?v=42swfg_inSc"
+  }
+]

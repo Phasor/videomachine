@@ -1,6 +1,7 @@
 """Find what is working on YouTube right now for a niche.
 
-Searches YouTube (no API key; uses yt-dlp) for each query, reads each video's
+Searches YouTube for each query (through the YouTube Data API when YOUTUBE_API_KEY
+is set in .env, about 400 quota units per query; otherwise by scraping with yt-dlp), reads each video's
 views, age, length and channel size, and ranks by two signals:
 
   views_per_day  how fast the video is collecting views
@@ -14,8 +15,13 @@ Usage:
 import argparse
 import datetime as dt
 import json
+import os
+import re
 import subprocess
 import sys
+import urllib.error
+import urllib.parse
+import urllib.request
 
 
 def search(query, n, by_date):
@@ -35,20 +41,104 @@ def search(query, n, by_date):
     return rows
 
 
+# ---- YouTube Data API v3 (used when YOUTUBE_API_KEY is set in the environment or in .env) ----
+
+API = "https://www.googleapis.com/youtube/v3/"
+UNITS = {"search": 100, "videos": 1, "channels": 1}
+used = {"units": 0}
+
+
+def api_key():
+    key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    d = os.path.abspath(os.getcwd())
+    while not key:
+        f = os.path.join(d, ".env")
+        if os.path.exists(f):
+            for line in open(f, encoding="utf-8"):
+                if line.strip().startswith("YOUTUBE_API_KEY="):
+                    key = line.split("=", 1)[1].strip().strip('"').strip("'")
+            break
+        if os.path.dirname(d) == d:
+            break
+        d = os.path.dirname(d)
+    return key or None
+
+
+def call(key, endpoint, **params):
+    url = API + endpoint + "?" + urllib.parse.urlencode({**params, "key": key})
+    try:
+        with urllib.request.urlopen(url, timeout=60) as r:
+            used["units"] += UNITS[endpoint]
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            msg = json.loads(e.read().decode()).get("error", {}).get("message", "")
+        except Exception:
+            msg = ""
+        # never echo the key
+        sys.exit(f"YouTube API error {e.code} on {endpoint}: {msg.replace(key, '<key>')[:300]}")
+
+
+def seconds(iso):
+    m = re.match(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
+    d, h, mi, s = (int(x or 0) for x in m.groups())
+    return d * 86400 + h * 3600 + mi * 60 + s
+
+
+def api_videos(key, query, days, n, region):
+    """Up to n videos per (order, length band): most viewed and most relevant, 4-20 min and 20+ min."""
+    after = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ids = []
+    for order in ("viewCount", "relevance"):
+        for band in ("medium", "long"):
+            r = call(key, "search", part="id", type="video", q=query, order=order, videoDuration=band,
+                     publishedAfter=after, maxResults=min(n, 50), regionCode=region, relevanceLanguage="en")
+            ids += [i["id"]["videoId"] for i in r.get("items", []) if i["id"].get("videoId")]
+    ids = list(dict.fromkeys(ids))
+    vids = []
+    for i in range(0, len(ids), 50):
+        r = call(key, "videos", part="snippet,statistics,contentDetails,liveStreamingDetails", id=",".join(ids[i:i + 50]))
+        vids += r.get("items", [])
+    chans = list({v["snippet"]["channelId"] for v in vids})
+    subs = {}
+    for i in range(0, len(chans), 50):
+        r = call(key, "channels", part="statistics", id=",".join(chans[i:i + 50]))
+        for c in r.get("items", []):
+            st = c["statistics"]
+            subs[c["id"]] = 0 if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount", 0))
+    rows = []
+    for v in vids:
+        if "liveStreamingDetails" in v or "viewCount" not in v["statistics"]:
+            continue
+        dur = seconds(v["contentDetails"].get("duration"))
+        if dur <= 240:
+            continue
+        rows.append({
+            "id": v["id"], "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
+            "channel_follower_count": subs.get(v["snippet"]["channelId"], 0),
+            "view_count": int(v["statistics"]["viewCount"]), "duration": dur,
+            "upload_date": v["snippet"]["publishedAt"][:10].replace("-", ""),
+        })
+    return rows
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("queries", nargs="+")
     ap.add_argument("--days", type=int, default=30, help="only videos uploaded in the last N days")
     ap.add_argument("--per-query", type=int, default=15)
     ap.add_argument("--out", default="research.md")
+    ap.add_argument("--region", default="GB", help="country whose search results to sample (API only), e.g. GB or US")
+    ap.add_argument("--no-api", action="store_true", help="ignore YOUTUBE_API_KEY and scrape search results")
     args = ap.parse_args()
 
     today = dt.date.today()
+    key = None if args.no_api else api_key()
     seen, videos = set(), []
     for q in args.queries:
         # relevance finds the hits, date order finds what is new: take both
-        for by_date in (False, True):
-            for v in search(q, args.per_query, by_date):
+        batches = [api_videos(key, q, args.days, args.per_query, args.region)] if key else [search(q, args.per_query, d) for d in (False, True)]
+        for batch in batches:
+            for v in batch:
                 vid = v.get("id")
                 if not vid or vid in seen or not v.get("upload_date") or v.get("view_count") is None:
                     continue
@@ -98,18 +188,18 @@ def main():
 
     md = [
         f"# YouTube research: {', '.join(args.queries)}",
-        f"\nRun {today.isoformat()} · last {args.days} days · {len(videos)} videos over 4 minutes.",
+        f"\nRun {today.isoformat()} · last {args.days} days · {len(videos)} videos over 4 minutes · "
+        + (f"YouTube Data API, region {args.region}: per query, the most viewed and the most relevant videos, so medians lean towards hits." if key else "scraped search results (small sample)."),
         "\n## By query\n", "\n".join(summary),
         "\n## Fastest-growing videos\n", table(videos[:25]),
         "\n## Outliers (views far above the channel's size)\n", table(outliers[:15]),
     ]
-    import os
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
         f.write("\n".join(md) + "\n")
     with open(args.out.rsplit(".", 1)[0] + ".json", "w", encoding="utf-8") as f:
         json.dump(videos, f, indent=2)
-    print(f"{len(videos)} videos -> {args.out}")
+    print(f"{len(videos)} videos -> {args.out}" + (f" (API quota used: {used['units']} of 10,000 a day)" if key else ""))
 
 
 if __name__ == "__main__":
