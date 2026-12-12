@@ -25,6 +25,7 @@ pipeline/
   research/yt_channel.py    profile of one channel taken as inspiration
   voice.mjs                 narration step; providers in pipeline/voices/
   build.mjs                 builds a video's HyperFrames files
+  make.mjs                  one command: voice if needed, build, check, render, measure sound
   lib/                      timing (word-level cues) and the shared look
 videos/<name>/      one folder per video: data.json, script.json, scenes.mjs, assets
 research/           research reports
@@ -59,5 +60,9 @@ The build only reads `narration.json`, so the voice is swappable: `kokoro` (free
 Research, sourcing, scripting, narration, captions, timing, building and rendering run from commands. The scenes for each video (`scenes.mjs`) are written per film by the agent, because each topic needs its own drawings; the shared look and scaffolding are in `pipeline/lib`. Uploading is manual.
 
 ## Music
+
+There are two ways in: `/start-channel` once per channel (topic area through `/find-niche`, then the character and the voice), and `/video-ideas` then `/make-video` for each video.
+
+Narration recordings (`assets/voice/`), voice samples, rendered videos, check output and raw research data are not committed: they are regenerated (run `pipeline/voice.mjs` after cloning to recreate a video's narration).
 
 Music tracks are not committed (`assets/bgm/` is ignored) because catalog music is licensed to the account that fetched it. Put a track at the path named in a video's `script.json` (`music.file`) and re-run `pipeline/voice.mjs`; with no file there the video builds without music.
